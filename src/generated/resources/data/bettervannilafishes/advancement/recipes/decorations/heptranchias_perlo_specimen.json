@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_heptranchias_perlo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "bettervannilafishes:heptranchias_perlo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bettervannilafishes:heptranchias_perlo_specimen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_heptranchias_perlo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bettervannilafishes:heptranchias_perlo_specimen"
+    ]
+  }
+}

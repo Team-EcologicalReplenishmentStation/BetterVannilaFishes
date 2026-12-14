@@ -1,0 +1,6 @@
+{
+  "parent": "builtin/entity",
+  "textures": {
+    "particle": "bettervannilafishes:block/latimeria_menadoensis_specimen"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chelonia_mydas": {
+      "conditions": {
+        "items": [
+          {
+            "items": "bettervannilafishes:chelonia_mydas"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bettervannilafishes:chelonia_mydas_specimen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chelonia_mydas"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bettervannilafishes:chelonia_mydas_specimen"
+    ]
+  }
+}

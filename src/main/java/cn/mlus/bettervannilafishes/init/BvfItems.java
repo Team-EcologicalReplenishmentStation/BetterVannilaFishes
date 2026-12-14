@@ -146,6 +146,20 @@ public class BvfItems {
                     SoundEvents.BUCKET_EMPTY_FISH,
                     new Item.Properties().stacksTo(1)
             ));
+    public static final DeferredHolder<Item,Item> ISURUS_OXYRINCHUS_BUCKET = ITEMS.register("isurus_oxyrinchus_bucket",
+            () -> new MobBucketItem(
+                    BvfEntities.ISURUS_OXYRINCHUS.get(),
+                    Fluids.WATER,
+                    SoundEvents.BUCKET_EMPTY_FISH,
+                    new Item.Properties().stacksTo(1)
+            ));
+    public static final DeferredHolder<Item,Item> HEPTRANCHIAS_PERLO_BUCKET = ITEMS.register("heptranchias_perlo_bucket",
+            () -> new MobBucketItem(
+                    BvfEntities.HEPTRANCHIAS_PERLO.get(),
+                    Fluids.WATER,
+                    SoundEvents.BUCKET_EMPTY_FISH,
+                    new Item.Properties().stacksTo(1)
+            ));
     public static final DeferredHolder<Item,Item> ALOPIAS_VULPINUS_BUCKET = ITEMS.register("alopias_vulpinus_bucket",
             () -> new MobBucketItem(BvfEntities.ALOPIAS_VULPINUS.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH,
                     new Item.Properties().stacksTo(1)));
@@ -184,6 +198,10 @@ public class BvfItems {
                     SoundEvents.BUCKET_EMPTY_FISH,
                     new Item.Properties().stacksTo(1)
             ));
+    public static final DeferredHolder<Item,Item> LATIMERIA_CHALUMNAE_BUCKET = ITEMS.register("latimeria_chalumnae_bucket",
+            () -> new MobBucketItem(BvfEntities.LATIMERIA_CHALUMNAE.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item,Item> LATIMERIA_MENADOENSIS_BUCKET = ITEMS.register("latimeria_menadoensis_bucket",
+            () -> new MobBucketItem(BvfEntities.LATIMERIA_MENADOENSIS.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> DOSIDICUS_GIGAS_BUCKET = ITEMS.register("dosidicus_gigas_bucket",
             () -> new MobBucketItem(
                     BvfEntities.DOSIDICUS_GIGAS.get(),
@@ -313,6 +331,13 @@ public class BvfItems {
     public static final DeferredHolder<Item,Item> CICHLA_OCELLARIS_BUCKET = ITEMS.register("cichla_ocellaris_bucket",
             () -> new MobBucketItem(
                     BvfEntities.CICHLA_OCELLARIS.get(),
+                    Fluids.WATER,
+                    SoundEvents.BUCKET_EMPTY_FISH,
+                    new Item.Properties().stacksTo(1)
+            ));
+    public static final DeferredHolder<Item,Item> LUTJANUS_SEBAE_BUCKET = ITEMS.register("lutjanus_sebae_bucket",
+            () -> new MobBucketItem(
+                    BvfEntities.LUTJANUS_SEBAE.get(),
                     Fluids.WATER,
                     SoundEvents.BUCKET_EMPTY_FISH,
                     new Item.Properties().stacksTo(1)
@@ -527,6 +552,12 @@ public class BvfItems {
                     SoundEvents.BUCKET_EMPTY_FISH,
                     new Item.Properties().stacksTo(1)
             ));
+    public static final DeferredHolder<Item,Item> DERMOCHELYS_CORIACEA_BUCKET = ITEMS.register("dermochelys_coriacea_bucket",
+            () -> new MobBucketItem(BvfEntities.DERMOCHELYS_CORIACEA.get(), Fluids.WATER,
+                    SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item,Item> CHELONIA_MYDAS_BUCKET = ITEMS.register("chelonia_mydas_bucket",
+            () -> new MobBucketItem(BvfEntities.CHELONIA_MYDAS.get(), Fluids.WATER,
+                    SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
     //Spawn Egg backgroundColor should always be 0xFFFFFF and highlightColor should always be 0x000000.
     public static final DeferredHolder<Item,Item> MELANOGRAMMUS_AEGLEFINUS_SPAWN_EGG = ITEMS.register("melanogrammus_aeglefinus_spawn_egg",
             () -> new DeferredSpawnEggItem(
@@ -606,11 +637,19 @@ public class BvfItems {
                     new Item.Properties()
             ));
     public static final DeferredHolder<Item,Item> DERMOCHELYS_CORIACEA_SPAWN_EGG = ITEMS.register("dermochelys_coriacea_spawn_egg",
-            () -> new DeferredSpawnEggItem(BvfEntities.DERMOCHELYS_CORIACEA, 0x292D32, 0xA9A49B, new Item.Properties()));
-    public static final DeferredHolder<Item,Item> DERMOCHELYS_CORIACEA_BUCKET = ITEMS.register("dermochelys_coriacea_bucket",
-            () -> new MobBucketItem(BvfEntities.DERMOCHELYS_CORIACEA.get(), Fluids.WATER,
-                    SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
-    public static final DeferredHolder<Item,Item> DERMOCHELYS_CORIACEA = ITEMS.register("dermochelys_coriacea",
+            () -> new DeferredSpawnEggItem(
+                    BvfEntities.DERMOCHELYS_CORIACEA,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
+    public static final DeferredHolder<Item,Item> CHELONIA_MYDAS_SPAWN_EGG = ITEMS.register("chelonia_mydas_spawn_egg",
+            () -> new DeferredSpawnEggItem(
+                    BvfEntities.CHELONIA_MYDAS,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()));
+    public static final DeferredHolder<Item,Item> CHELONIA_MYDAS = ITEMS.register("chelonia_mydas",
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder()
                     .nutrition(3).saturationModifier(0.3F).build())));
     public static final DeferredHolder<Item,Item> DIODON_HOLOCANTHUS_SPAWN_EGG = ITEMS.register("diodon_holocanthus_spawn_egg",
@@ -676,6 +715,20 @@ public class BvfItems {
                     0x000000,
                     new Item.Properties()
             ));
+    public static final DeferredHolder<Item,Item> ISURUS_OXYRINCHUS_SPAWN_EGG = ITEMS.register("isurus_oxyrinchus_spawn_egg",
+            () -> new DeferredSpawnEggItem(
+                    BvfEntities.ISURUS_OXYRINCHUS,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
+    public static final DeferredHolder<Item,Item> HEPTRANCHIAS_PERLO_SPAWN_EGG = ITEMS.register("heptranchias_perlo_spawn_egg",
+            () -> new DeferredSpawnEggItem(
+                    BvfEntities.HEPTRANCHIAS_PERLO,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
     public static final DeferredHolder<Item,Item> ALOPIAS_VULPINUS_SPAWN_EGG = ITEMS.register("alopias_vulpinus_spawn_egg",
             () -> new DeferredSpawnEggItem(
                     BvfEntities.ALOPIAS_VULPINUS,
@@ -718,6 +771,18 @@ public class BvfItems {
                     0x000000,
                     new Item.Properties()
             ));
+    public static final DeferredHolder<Item,Item> LATIMERIA_CHALUMNAE_SPAWN_EGG = ITEMS.register("latimeria_chalumnae_spawn_egg",
+            () -> new DeferredSpawnEggItem(
+                    BvfEntities.LATIMERIA_CHALUMNAE,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()));
+    public static final DeferredHolder<Item,Item> LATIMERIA_MENADOENSIS_SPAWN_EGG = ITEMS.register("latimeria_menadoensis_spawn_egg",
+            () -> new DeferredSpawnEggItem(
+                    BvfEntities.LATIMERIA_MENADOENSIS,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()));
     public static final DeferredHolder<Item,Item> DOSIDICUS_GIGAS_SPAWN_EGG = ITEMS.register("dosidicus_gigas_spawn_egg",
             () -> new DeferredSpawnEggItem(
                     BvfEntities.DOSIDICUS_GIGAS,
@@ -847,6 +912,13 @@ public class BvfItems {
     public static final DeferredHolder<Item,Item> CICHLA_OCELLARIS_SPAWN_EGG = ITEMS.register("cichla_ocellaris_spawn_egg",
             () -> new DeferredSpawnEggItem(
                     BvfEntities.CICHLA_OCELLARIS,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
+    public static final DeferredHolder<Item,Item> LUTJANUS_SEBAE_SPAWN_EGG = ITEMS.register("lutjanus_sebae_spawn_egg",
+            () -> new DeferredSpawnEggItem(
+                    BvfEntities.LUTJANUS_SEBAE,
                     0xFFFFFF,
                     0x000000,
                     new Item.Properties()
@@ -1107,6 +1179,14 @@ public class BvfItems {
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4f)
                     .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
                     .build())));
+    public static final DeferredHolder<Item,Item> ISURUS_OXYRINCHUS = ITEMS.register("isurus_oxyrinchus",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4f)
+                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
+                    .build())));
+    public static final DeferredHolder<Item,Item> HEPTRANCHIAS_PERLO = ITEMS.register("heptranchias_perlo",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4f)
+                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
+                    .build())));
     public static final DeferredHolder<Item,Item> ALOPIAS_VULPINUS = ITEMS.register("alopias_vulpinus",
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4f)
                     .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f).build())));
@@ -1133,6 +1213,10 @@ public class BvfItems {
     public static final DeferredHolder<Item,Item> EPINEPHELUS_TUKULA = ITEMS.register("epinephelus_tukula",
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4f)
                     .build())));
+    public static final DeferredHolder<Item,Item> LATIMERIA_CHALUMNAE = ITEMS.register("latimeria_chalumnae",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4f).build())));
+    public static final DeferredHolder<Item,Item> LATIMERIA_MENADOENSIS = ITEMS.register("latimeria_menadoensis",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4f).build())));
     public static final DeferredHolder<Item,Item> COOKED_EPINEPHELUS = ITEMS.register("cooked_epinephelus",
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder().nutrition(6).saturationModifier(0.6f)
                     .build())));
@@ -1182,6 +1266,8 @@ public class BvfItems {
     public static final DeferredHolder<Item,Item> CICHLA_PINIMA = ITEMS.register("cichla_pinima",
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationModifier(0.1f).build())));
     public static final DeferredHolder<Item,Item> CICHLA_OCELLARIS = ITEMS.register("cichla_ocellaris",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationModifier(0.1f).build())));
+    public static final DeferredHolder<Item,Item> LUTJANUS_SEBAE = ITEMS.register("lutjanus_sebae",
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationModifier(0.1f).build())));
     public static final DeferredHolder<Item,Item> CHANNA_MICROPELTES = ITEMS.register("channa_micropeltes",
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.2f).build())));
@@ -1259,6 +1345,9 @@ public class BvfItems {
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.2f).build())));
     public static final DeferredHolder<Item,Item> COOKED_HYPOPHTHALMICHTHYS_NOBILIS = ITEMS.register("cooked_hypophthalmichthys_nobilis",
             () -> new Item(new Item.Properties().food(new FoodProperties.Builder().nutrition(5).saturationModifier(0.6f).build())));
+    public static final DeferredHolder<Item,Item> DERMOCHELYS_CORIACEA = ITEMS.register("dermochelys_coriacea",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(3).saturationModifier(0.3F).build())));
     //Specimen
     public static final DeferredHolder<Item,Item> GADUS_MORHUA_SPECIMEN = ITEMS.register("gadus_morhua_specimen",
             () -> new BlockItem(BvfBlocks.GADUS_MORHUA_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
@@ -1278,6 +1367,10 @@ public class BvfItems {
             () -> new BlockItem(BvfBlocks.NEMATISTIUS_PECTORALIS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> GALEOCERDO_CUVIER_SPECIMEN = ITEMS.register("galeocerdo_cuvier_specimen",
             () -> new BlockItem(BvfBlocks.GALEOCERDO_CUVIER_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item,Item> ISURUS_OXYRINCHUS_SPECIMEN = ITEMS.register("isurus_oxyrinchus_specimen",
+            () -> new BlockItem(BvfBlocks.ISURUS_OXYRINCHUS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item,Item> HEPTRANCHIAS_PERLO_SPECIMEN = ITEMS.register("heptranchias_perlo_specimen",
+            () -> new BlockItem(BvfBlocks.HEPTRANCHIAS_PERLO_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> ALOPIAS_VULPINUS_SPECIMEN = ITEMS.register("alopias_vulpinus_specimen",
             () -> new BlockItem(BvfBlocks.ALOPIAS_VULPINUS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> NEGAPRION_ACUTIDENS_SPECIMEN = ITEMS.register("negaprion_acutidens_specimen",
@@ -1290,6 +1383,10 @@ public class BvfItems {
             () -> new BlockItem(BvfBlocks.EPINEPHELUS_ITAJARA_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> EPINEPHELUS_TUKULA_SPECIMEN = ITEMS.register("epinephelus_tukula_specimen",
             () -> new BlockItem(BvfBlocks.EPINEPHELUS_TUKULA_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item,Item> LATIMERIA_CHALUMNAE_SPECIMEN = ITEMS.register("latimeria_chalumnae_specimen",
+            () -> new BlockItem(BvfBlocks.LATIMERIA_CHALUMNAE_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item,Item> LATIMERIA_MENADOENSIS_SPECIMEN = ITEMS.register("latimeria_menadoensis_specimen",
+            () -> new BlockItem(BvfBlocks.LATIMERIA_MENADOENSIS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> CICHLA_ORINOCENSIS_SPECIMEN = ITEMS.register("cichla_orinocensis_specimen",
             () -> new BlockItem(BvfBlocks.CICHLA_ORINOCENSIS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> CICHLA_JARIINA_SPECIMEN = ITEMS.register("cichla_jariina_specimen",
@@ -1302,6 +1399,8 @@ public class BvfItems {
             () -> new BlockItem(BvfBlocks.CICHLA_PINIMA_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> CICHLA_OCELLARIS_SPECIMEN = ITEMS.register("cichla_ocellaris_specimen",
             () -> new BlockItem(BvfBlocks.CICHLA_OCELLARIS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item,Item> LUTJANUS_SEBAE_SPECIMEN = ITEMS.register("lutjanus_sebae_specimen",
+            () -> new BlockItem(BvfBlocks.LUTJANUS_SEBAE_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> CHANNA_MICROPELTES_SPECIMEN = ITEMS.register("channa_micropeltes_specimen",
             () -> new BlockItem(BvfBlocks.CHANNA_MICROPELTES_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> CHANNA_ARGUS_SPECIMEN = ITEMS.register("channa_argus_specimen",
@@ -1400,6 +1499,8 @@ public class BvfItems {
             () -> new BlockItem(BvfBlocks.AMPHIPRION_TRICINCTUS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final DeferredHolder<Item,Item> DERMOCHELYS_CORIACEA_SPECIMEN = ITEMS.register("dermochelys_coriacea_specimen",
             () -> new BlockItem(BvfBlocks.DERMOCHELYS_CORIACEA_SPECIMEN.get(), new Item.Properties().stacksTo(1)));
+    public static final DeferredHolder<Item,Item> CHELONIA_MYDAS_SPECIMEN = ITEMS.register("chelonia_mydas_specimen",
+            () -> new BlockItem(BvfBlocks.CHELONIA_MYDAS_SPECIMEN.get(), new Item.Properties().stacksTo(1)));
     //Weapon
     public static final DeferredHolder<Item,Item> ENCHANTED_PUFFERFISH = ITEMS.register("enchanted_pufferfish",
             () -> new EnchantedPuffer(new Item.Properties()));

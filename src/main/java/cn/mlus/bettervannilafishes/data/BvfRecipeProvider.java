@@ -228,6 +228,31 @@ public class BvfRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(BvfItems.HYPOPHTHALMICHTHYS_NOBILIS.get()), has(BvfItems.HYPOPHTHALMICHTHYS_NOBILIS.get()))
                 .save(pWriter, BetterVannilaFishes.prefix("tropical_fish_from_hypophthalmichthys_nobilis"));
 
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, Items.TROPICAL_FISH,1)
+                .requires(BvfItems.CHAETODON_STRIATUS.get())
+                .unlockedBy(getHasName(BvfItems.CHAETODON_STRIATUS.get()), has(BvfItems.CHAETODON_STRIATUS.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("tropical_fish_from_chaetodon_striatus"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, Items.TROPICAL_FISH,1)
+                .requires(BvfItems.CHAETODON_UNIMACULATUS.get())
+                .unlockedBy(getHasName(BvfItems.CHAETODON_UNIMACULATUS.get()), has(BvfItems.CHAETODON_UNIMACULATUS.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("tropical_fish_from_chaetodon_unimaculatus"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, Items.TROPICAL_FISH,1)
+                .requires(BvfItems.CHAETODON_AURIGA.get())
+                .unlockedBy(getHasName(BvfItems.CHAETODON_AURIGA.get()), has(BvfItems.CHAETODON_AURIGA.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("tropical_fish_from_chaetodon_auriga"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, Items.TROPICAL_FISH,1)
+                .requires(BvfItems.CHAETODON_XANTHURUS.get())
+                .unlockedBy(getHasName(BvfItems.CHAETODON_XANTHURUS.get()), has(BvfItems.CHAETODON_XANTHURUS.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("tropical_fish_from_chaetodon_xanthurus"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, Items.TROPICAL_FISH,1)
+                .requires(BvfItems.CHAETODON_RETICULATUS.get())
+                .unlockedBy(getHasName(BvfItems.CHAETODON_RETICULATUS.get()), has(BvfItems.CHAETODON_RETICULATUS.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("tropical_fish_from_chaetodon_reticulatus"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, Items.TROPICAL_FISH,1)
+                .requires(BvfItems.CHAETODON_SPECULUM.get())
+                .unlockedBy(getHasName(BvfItems.CHAETODON_SPECULUM.get()), has(BvfItems.CHAETODON_SPECULUM.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("tropical_fish_from_chaetodon_speculum"));
+
         ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, BvfItems.GADUS_MORHUA_SPECIMEN.get(),1)
                 .requires(BvfItems.GADUS_MORHUA.get())
                 .requires(Items.HONEYCOMB)
@@ -273,6 +298,18 @@ public class BvfRecipeProvider extends RecipeProvider {
                 .requires(Items.HONEYCOMB)
                 .unlockedBy(getHasName(BvfItems.GALEOCERDO_CUVIER.get()), has(BvfItems.GALEOCERDO_CUVIER.get()))
                 .save(pWriter, BetterVannilaFishes.prefix("galeocerdo_cuvier_specimen"));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get(),1)
+                .requires(BvfItems.ISURUS_OXYRINCHUS.get())
+                .requires(Items.HONEYCOMB)
+                .unlockedBy(getHasName(BvfItems.ISURUS_OXYRINCHUS.get()), has(BvfItems.ISURUS_OXYRINCHUS.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("isurus_oxyrinchus_specimen"));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get(),1)
+                .requires(BvfItems.HEPTRANCHIAS_PERLO.get())
+                .requires(Items.HONEYCOMB)
+                .unlockedBy(getHasName(BvfItems.HEPTRANCHIAS_PERLO.get()), has(BvfItems.HEPTRANCHIAS_PERLO.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("heptranchias_perlo_specimen"));
         ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, BvfItems.ALOPIAS_VULPINUS_SPECIMEN.get(), 1)
                 .requires(BvfItems.ALOPIAS_VULPINUS.get())
                 .requires(Items.HONEYCOMB)
@@ -323,6 +360,11 @@ public class BvfRecipeProvider extends RecipeProvider {
                 .requires(Items.HONEYCOMB)
                 .unlockedBy(getHasName(BvfItems.CICHLA_OCELLARIS.get()), has(BvfItems.CICHLA_OCELLARIS.get()))
                 .save(pWriter, BetterVannilaFishes.prefix("cichla_ocellaris_specimen"));
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, BvfItems.LUTJANUS_SEBAE_SPECIMEN.get(),1)
+                .requires(BvfItems.LUTJANUS_SEBAE.get())
+                .requires(Items.HONEYCOMB)
+                .unlockedBy(getHasName(BvfItems.LUTJANUS_SEBAE.get()), has(BvfItems.LUTJANUS_SEBAE.get()))
+                .save(pWriter, BetterVannilaFishes.prefix("lutjanus_sebae_specimen"));
         ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, BvfItems.CHANNA_MICROPELTES_SPECIMEN.get(),1)
                 .requires(BvfItems.CHANNA_MICROPELTES.get())
                 .requires(Items.HONEYCOMB)
@@ -412,6 +454,9 @@ public class BvfRecipeProvider extends RecipeProvider {
                 .save(pWriter, BetterVannilaFishes.prefix("hypophthalmichthys_nobilis_specimen"));
 
         addSpecimenRecipe(pWriter, BvfItems.DERMOCHELYS_CORIACEA, BvfItems.DERMOCHELYS_CORIACEA_SPECIMEN, "dermochelys_coriacea_specimen");
+        addSpecimenRecipe(pWriter, BvfItems.CHELONIA_MYDAS, BvfItems.CHELONIA_MYDAS_SPECIMEN, "chelonia_mydas_specimen");
+        addSpecimenRecipe(pWriter, BvfItems.LATIMERIA_CHALUMNAE, BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN, "latimeria_chalumnae_specimen");
+        addSpecimenRecipe(pWriter, BvfItems.LATIMERIA_MENADOENSIS, BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN, "latimeria_menadoensis_specimen");
 
         addSpecimenRecipe(pWriter, BvfItems.BETTA_SPLENDENS, BvfItems.BETTA_SPLENDENS_SPECIMEN, "betta_splendens_specimen");
         addSpecimenRecipe(pWriter, BvfItems.BETTA_SIAMORIENTALIS, BvfItems.BETTA_SIAMORIENTALIS_SPECIMEN, "betta_siamorientalis_specimen");

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#bettervannilafishes:deep_warm_oceans",
+  "spawners": {
+    "type": "bettervannilafishes:latimeria_chalumnae",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

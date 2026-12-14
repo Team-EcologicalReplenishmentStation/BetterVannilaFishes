@@ -9,6 +9,8 @@
     "bettervannilafishes:kajikia_audax",
     "bettervannilafishes:nematistius_pectoralis",
     "bettervannilafishes:galeocerdo_cuvier",
+    "bettervannilafishes:isurus_oxyrinchus",
+    "bettervannilafishes:heptranchias_perlo",
     "bettervannilafishes:alopias_vulpinus",
     "bettervannilafishes:humboldt_squid",
     "bettervannilafishes:epinephelus_lanceolatus",
@@ -32,6 +34,7 @@
     "bettervannilafishes:cichla_piquiti",
     "bettervannilafishes:cichla_pinima",
     "bettervannilafishes:cichla_ocellaris",
+    "bettervannilafishes:lutjanus_sebae",
     "bettervannilafishes:channa_micropeltes",
     "bettervannilafishes:channa_argus",
     "bettervannilafishes:elopichthys_bambusa",
@@ -59,6 +62,8 @@
     "bettervannilafishes:pterois_volitans",
     "bettervannilafishes:pterois_lunulata",
     "bettervannilafishes:pterois_radiata",
-    "#bettervannilafishes:puffer"
+    "#bettervannilafishes:puffer",
+    "bettervannilafishes:latimeria_chalumnae",
+    "bettervannilafishes:latimeria_menadoensis"
   ]
 }

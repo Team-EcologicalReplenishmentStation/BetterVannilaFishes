@@ -1,9 +1,19 @@
 package cn.mlus.bettervannilafishes.entity.dermochelyscoriacea;
 
 import cn.mlus.bettervannilafishes.client.animator.GeneralAnimator;
+import cn.mlus.bettervannilafishes.client.animator.DermochelysCoriaceaAnimator;
 import cn.mlus.bettervannilafishes.entity.BvfEntity;
 import cn.mlus.bettervannilafishes.entity.galeocerdo.GaleocerdoCuvierEntity;
-import cn.mlus.bettervannilafishes.init.BvfEntities;
+import cn.mlus.bettervannilafishes.init.BvfItems;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.animal.Bucketable;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.component.CustomData;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
@@ -45,14 +55,18 @@ import software.bernie.geckolib.util.GeckoLibUtil;
 import java.util.Comparator;
 import java.util.EnumSet;
 
-public class DermochelysCoriacea extends Animal implements BvfEntity<DermochelysCoriacea>, software.bernie.geckolib.animatable.GeoEntity {
+public class DermochelysCoriacea extends Animal implements BvfEntity<DermochelysCoriacea>, software.bernie.geckolib.animatable.GeoEntity, Bucketable {
+    private boolean fromBucket;
+    private boolean escaping;
     private static final double NORMAL_SWIM_SPEED = 0.5D;
-    private static final double ESCAPING_SWIM_SPEED = 0.6D;
+    protected static final double BASE_MOVEMENT_SPEED = 0.25D;
+    private static final double ESCAPING_SWIM_SPEED = 0.36D * 0.85D;
+    private static final float BABY_SPEED_FACTOR = 0.7F;
     private static final double WATER_ACCELERATION = 0.035D;
     private static final EntityDataAccessor<Integer> VARIANT = SynchedEntityData.defineId(DermochelysCoriacea.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> LAND_WALK_FRAME = SynchedEntityData.defineId(DermochelysCoriacea.class, EntityDataSerializers.INT);
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
-    private final GeneralAnimator<DermochelysCoriacea> animator = new GeneralAnimator<>(this);
+    private final DermochelysCoriaceaAnimator animator = new DermochelysCoriaceaAnimator(this);
 
     public DermochelysCoriacea(EntityType<? extends DermochelysCoriacea> type, Level level) {
         super(type, level);
@@ -76,7 +90,12 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
         this.goalSelector.addGoal(0, new PanicGoal(this, 1D) {
             @Override
             public boolean canUse() {
-                return super.canUse() && !onGround();
+                return DermochelysCoriacea.this.isInWater() && super.canUse();
+            }
+
+            @Override
+            public boolean canContinueToUse() {
+                return DermochelysCoriacea.this.isInWater() && super.canContinueToUse();
             }
 
             @Override
@@ -93,8 +112,24 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
         });
         this.goalSelector.addGoal(1, new AvoidTigerSharkGoal(this));
         this.goalSelector.addGoal(2, new TryFindWaterGoal(this));
+        this.registerWanderGoals();
+    }
+
+    protected void registerWanderGoals() {
         this.goalSelector.addGoal(3, new RandomSwimmingGoal(this, 1.0D, 1));
         this.goalSelector.addGoal(4, new RandomStrollGoal(this, 0.7D, 120, false));
+    }
+
+    protected boolean swimsContinuously() {
+        return true;
+    }
+
+    protected float getLandTurnSpeedMultiplier() {
+        return 1.0F;
+    }
+
+    protected String getWaterAnimation() {
+        return !this.isBaby() && this.isSprinting() ? "animation.quickly_swim" : "animation.swim";
     }
 
     @Override
@@ -102,7 +137,7 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
         controllers.add(new AnimationController<>(this, "main", 5, state -> {
             RawAnimation animation = RawAnimation.begin();
             if (this.isInWater()) {
-                animation.thenLoop(this.isBaby() ? "animation.swim" : this.isSprinting() ? "animation.quickly_swim" : "animation.swim");
+                animation.thenLoop(this.getWaterAnimation());
             } else if (this.getLandWalkFrame() >= 0) {
                 animation.thenLoop("animation.walk");
             } else {
@@ -116,7 +151,11 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
     public void tick() {
         if (!this.level().isClientSide) this.updateLandWalkFrame();
         super.tick();
-        if (this.level().isClientSide) this.animator.tick();
+        if (this.level().isClientSide) {
+            this.animator.tick();
+        } else {
+            this.updateEscapingSprint();
+        }
     }
 
     @Override
@@ -138,8 +177,12 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
         }
 
         int frame = this.getLandWalkFrame();
-        int cycleLength = this.isBaby() ? 15 : 30;
+        int cycleLength = this.isBaby() ? this.getBabyWalkCycleLength() : 30;
         this.entityData.set(LAND_WALK_FRAME, frame < 0 ? 0 : (frame + 1) % cycleLength);
+    }
+
+    protected int getBabyWalkCycleLength() {
+        return 15;
     }
 
     private int getLandWalkFrame() {
@@ -152,10 +195,17 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
     }
 
     private void setEscaping(boolean escaping) {
-        this.setSprinting(escaping);
+        if (!escaping && !this.isInWater()) this.getNavigation().stop();
+        this.escaping = escaping;
+        this.updateEscapingSprint();
         if (this.getAttribute(NeoForgeMod.SWIM_SPEED) != null) {
             this.getAttribute(NeoForgeMod.SWIM_SPEED).setBaseValue(escaping ? ESCAPING_SWIM_SPEED : NORMAL_SWIM_SPEED);
         }
+    }
+
+    private void updateEscapingSprint() {
+        boolean sprinting = this.escaping && this.isInWater();
+        if (this.isSprinting() != sprinting) this.setSprinting(sprinting);
     }
 
     @Override
@@ -167,19 +217,64 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
     public void addAdditionalSaveData(@NotNull CompoundTag tag) {
         super.addAdditionalSaveData(tag);
         tag.putInt("Variant", this.getVariant());
+        tag.putBoolean("FromBucket", this.fromBucket());
     }
 
     @Override
     public void readAdditionalSaveData(@NotNull CompoundTag tag) {
         super.readAdditionalSaveData(tag);
         if (tag.contains("Variant", 99)) this.setVariant(tag.getInt("Variant"));
+        this.setFromBucket(tag.getBoolean("FromBucket"));
+    }
+
+    @Override
+    public boolean fromBucket() {
+        return this.fromBucket;
+    }
+
+    @Override
+    public void setFromBucket(boolean fromBucket) {
+        this.fromBucket = fromBucket;
+    }
+
+    @Override
+    public @NotNull InteractionResult mobInteract(@NotNull Player player, @NotNull InteractionHand hand) {
+        return Bucketable.bucketMobPickup(player, hand, this).orElseGet(() -> super.mobInteract(player, hand));
+    }
+
+    @Override
+    public @NotNull ItemStack getBucketItemStack() {
+        return new ItemStack(BvfItems.DERMOCHELYS_CORIACEA_BUCKET.get());
+    }
+
+    @Override
+    public @NotNull SoundEvent getPickupSound() {
+        return SoundEvents.BUCKET_FILL_FISH;
+    }
+
+    @Override
+    public void saveToBucketTag(@NotNull ItemStack stack) {
+        Bucketable.saveDefaultDataToBucketTag(this, stack);
+        CustomData.update(DataComponents.BUCKET_ENTITY_DATA, stack, tag -> {
+            tag.putInt("Variant", this.getVariant());
+            tag.putInt("Age", this.getAge());
+        });
+    }
+
+    @Override
+    public void loadFromBucketTag(@NotNull CompoundTag tag) {
+        if (tag.contains("Variant", 99)) this.setVariant(tag.getInt("Variant"));
+        if (tag.contains("Age", 99)) this.setAge(tag.getInt("Age"));
+        Bucketable.loadDefaultDataFromBucketTag(this, tag);
     }
 
     @Override
     public @Nullable SpawnGroupData finalizeSpawn(@NotNull ServerLevelAccessor level, @NotNull DifficultyInstance difficulty,
                                                    @NotNull MobSpawnType reason, @Nullable SpawnGroupData spawnData) {
-        this.setVariant(level.getRandom().nextInt(2));
-        if (level.getRandom().nextFloat() < 0.2F) this.setBaby(true);
+        if (reason != MobSpawnType.BUCKET) {
+            this.setVariant(level.getRandom().nextInt(this.getVariantCount()));
+            if (level.getRandom().nextFloat() < 0.2F) this.setBaby(true);
+        }
         return super.finalizeSpawn(level, difficulty, reason, spawnData);
     }
 
@@ -188,15 +283,41 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
     }
 
     public void setVariant(int variant) {
-        this.entityData.set(VARIANT, Mth.clamp(variant, 0, 1));
+        this.entityData.set(VARIANT, Mth.clamp(variant, 0, this.getVariantCount() - 1));
+    }
+
+    protected int getVariantCount() {
+        return 2;
     }
 
     public static AttributeSupplier.@NotNull Builder createAttributes() {
+        return createAttributes(BASE_MOVEMENT_SPEED);
+    }
+
+    protected static AttributeSupplier.Builder createAttributes(double movementSpeed) {
         return Animal.createMobAttributes()
                 .add(Attributes.MAX_HEALTH, 60.0D)
-                .add(Attributes.MOVEMENT_SPEED, 0.25D)
+                .add(Attributes.MOVEMENT_SPEED, movementSpeed)
                 .add(Attributes.FOLLOW_RANGE, 24.0D)
                 .add(NeoForgeMod.SWIM_SPEED, NORMAL_SWIM_SPEED);
+    }
+
+    @Override
+    public void setAge(int age) {
+        super.setAge(age);
+        if (!this.level().isClientSide) {
+            var maxHealth = this.getAttribute(Attributes.MAX_HEALTH);
+            double targetHealth = this.getMaxHealthForAge();
+            if (maxHealth != null && maxHealth.getBaseValue() != targetHealth) {
+                float healthRatio = this.getHealth() / this.getMaxHealth();
+                maxHealth.setBaseValue(targetHealth);
+                this.setHealth(healthRatio * this.getMaxHealth());
+            }
+        }
+    }
+
+    protected double getMaxHealthForAge() {
+        return this.isBaby() ? 6.0D : 60.0D;
     }
 
     @Override
@@ -206,9 +327,11 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
 
     @Override
     public @Nullable AgeableMob getBreedOffspring(@NotNull ServerLevel level, @NotNull AgeableMob partner) {
-        DermochelysCoriacea baby = BvfEntities.DERMOCHELYS_CORIACEA.get().create(level);
-        if (baby != null) baby.setVariant(level.random.nextInt(2));
-        return baby;
+        if (this.getType().create(level) instanceof DermochelysCoriacea baby) {
+            baby.setVariant(level.random.nextInt(baby.getVariantCount()));
+            return baby;
+        }
+        return null;
     }
 
     @Override
@@ -228,7 +351,7 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
 
     @Override
     public @NotNull EntityDimensions getDefaultDimensions(@NotNull Pose pose) {
-        return super.getDefaultDimensions(pose).scale(this.isBaby() ? 0.35F : 1.0F);
+        return super.getDefaultDimensions(pose).scale(this.isBaby() ? 0.455F : 1.0F);
     }
 
     private static class AvoidTigerSharkGoal extends Goal {
@@ -242,6 +365,7 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
 
         @Override
         public boolean canUse() {
+            if (!this.dermochelysCoriacea.isInWater()) return false;
             this.shark = this.dermochelysCoriacea.level().getEntitiesOfClass(GaleocerdoCuvierEntity.class,
                             this.dermochelysCoriacea.getBoundingBox().inflate(20.0D), GaleocerdoCuvierEntity::isAlive).stream()
                     .min(Comparator.comparingDouble(this.dermochelysCoriacea::distanceToSqr))
@@ -251,7 +375,8 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
 
         @Override
         public boolean canContinueToUse() {
-            return this.shark != null && this.shark.isAlive() && this.dermochelysCoriacea.distanceToSqr(this.shark) < 576.0D;
+            return this.dermochelysCoriacea.isInWater() && this.shark != null && this.shark.isAlive()
+                    && this.dermochelysCoriacea.distanceToSqr(this.shark) < 576.0D;
         }
 
         @Override
@@ -291,10 +416,20 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
         }
 
         @Override
+        protected float rotlerp(float current, float target, float maxChange) {
+            float multiplier = this.dermochelysCoriacea.isInWater()
+                    ? 1.0F : this.dermochelysCoriacea.getLandTurnSpeedMultiplier();
+            return super.rotlerp(current, target, maxChange * multiplier);
+        }
+
+        @Override
         public void tick() {
             if (!this.dermochelysCoriacea.isInWater()) {
                 if (this.dermochelysCoriacea.canMoveOnLand()) {
                     super.tick();
+                    if (this.dermochelysCoriacea.isBaby()) {
+                        this.dermochelysCoriacea.setSpeed(this.dermochelysCoriacea.getSpeed() * BABY_SPEED_FACTOR);
+                    }
                 } else {
                     this.dermochelysCoriacea.setSpeed(0.0F);
                     this.dermochelysCoriacea.setXxa(0.0F);
@@ -311,19 +446,24 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
                 double dz = this.wantedZ - this.dermochelysCoriacea.getZ();
                 double horizontal = Math.sqrt(dx * dx + dz * dz);
                 float yaw = (float)(Mth.atan2(dz, dx) * Mth.RAD_TO_DEG) - 90.0F;
-                this.dermochelysCoriacea.setYRot(this.rotlerp(this.dermochelysCoriacea.getYRot(), yaw, 8.0F));
+                this.dermochelysCoriacea.setYRot(this.rotlerp(this.dermochelysCoriacea.getYRot(), yaw, 4.0F));
                 this.dermochelysCoriacea.yBodyRot = this.dermochelysCoriacea.getYRot();
                 float speed = (float)(this.speedModifier
                         * this.dermochelysCoriacea.getAttributeValue(Attributes.MOVEMENT_SPEED)
                         * this.dermochelysCoriacea.getAttributeValue(NeoForgeMod.SWIM_SPEED));
+                if (this.dermochelysCoriacea.isBaby()) speed *= BABY_SPEED_FACTOR;
                 this.dermochelysCoriacea.setSpeed(speed);
                 this.dermochelysCoriacea.setDeltaMovement(this.dermochelysCoriacea.getDeltaMovement().add(
                         dx / Math.max(horizontal, 1.0D) * speed * WATER_ACCELERATION,
                         dy * speed * WATER_ACCELERATION,
                         dz / Math.max(horizontal, 1.0D) * speed * WATER_ACCELERATION));
             } else if (this.dermochelysCoriacea.getNavigation().isDone()) {
-                Vec3 pos = BehaviorUtils.getRandomSwimmablePos(this.dermochelysCoriacea, 32, 7);
-                if (pos != null) this.dermochelysCoriacea.getNavigation().moveTo(pos.x, pos.y, pos.z, 1.0D);
+                if (this.dermochelysCoriacea.swimsContinuously()) {
+                    Vec3 pos = BehaviorUtils.getRandomSwimmablePos(this.dermochelysCoriacea, 32, 7);
+                    if (pos != null) this.dermochelysCoriacea.getNavigation().moveTo(pos.x, pos.y, pos.z, 1.0D);
+                } else {
+                    this.dermochelysCoriacea.setSpeed(0.0F);
+                }
             }
         }
     }

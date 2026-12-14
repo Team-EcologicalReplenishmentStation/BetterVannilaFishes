@@ -262,4 +262,12 @@ public abstract class BvfWaterAnimal extends WaterAnimal implements GeoEntity, B
             this.leader = pLeader;
         }
     }
+
+    @Override
+    public void onAboveBubbleCol(boolean downwards) {
+    }
+
+    @Override
+    public void onInsideBubbleColumn(boolean p_20322_) {
+    }
 }

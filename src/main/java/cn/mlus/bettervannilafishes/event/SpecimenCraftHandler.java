@@ -1,6 +1,7 @@
 package cn.mlus.bettervannilafishes.event;
 
 import cn.mlus.bettervannilafishes.block.FishSpecimen;
+import cn.mlus.bettervannilafishes.init.BvfItems;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.Container;
@@ -21,7 +22,7 @@ public class SpecimenCraftHandler {
         if (result.getItem() instanceof BlockItem item && item.getBlock() instanceof FishSpecimen) {
             for (int i = 0; i < inv.getContainerSize(); i++) {
                 ItemStack stack = inv.getItem(i);
-                if(!stack.is(ItemTags.FISHES))
+                if(!stack.is(ItemTags.FISHES) && !stack.is(BvfItems.CHELONIA_MYDAS.get()))
                     continue;
                 CustomData customData = stack.get(DataComponents.CUSTOM_DATA);
                 if (customData != null && customData.contains("Scale")) {

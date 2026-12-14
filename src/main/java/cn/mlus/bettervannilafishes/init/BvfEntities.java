@@ -11,6 +11,7 @@ import cn.mlus.bettervannilafishes.entity.chinesecarp.MylopharyngodonPiceus;
 import cn.mlus.bettervannilafishes.entity.chinesecarp.CtenopharyngodonIdella;
 import cn.mlus.bettervannilafishes.entity.chinesecarp.HypophthalmichthysMolitrix;
 import cn.mlus.bettervannilafishes.entity.cichlid.*;
+import cn.mlus.bettervannilafishes.entity.lutjanus.LutjanusSebaeEntity;
 import cn.mlus.bettervannilafishes.entity.clownfish.*;
 import cn.mlus.bettervannilafishes.entity.cod.GadusMorhua;
 import cn.mlus.bettervannilafishes.entity.cod.MelanogrammusAeglefinus;
@@ -21,8 +22,12 @@ import cn.mlus.bettervannilafishes.entity.epinephelus.EpinephelusLanceolatus;
 import cn.mlus.bettervannilafishes.entity.epinephelus.EpinephelusTukula;
 import cn.mlus.bettervannilafishes.entity.featherstar.ComatulidaEntity;
 import cn.mlus.bettervannilafishes.entity.galeocerdo.GaleocerdoCuvierEntity;
+import cn.mlus.bettervannilafishes.entity.isurus.IsurusOxyrinchusEntity;
+import cn.mlus.bettervannilafishes.entity.heptranchias.HeptranchiasPerloEntity;
 import cn.mlus.bettervannilafishes.entity.husodauricus.HusoDauricus;
 import cn.mlus.bettervannilafishes.entity.katsuwonus.KatsuwonusPelamisEntity;
+import cn.mlus.bettervannilafishes.entity.latimeria.LatimeriaChalumnae;
+import cn.mlus.bettervannilafishes.entity.latimeria.LatimeriaMenadoensis;
 import cn.mlus.bettervannilafishes.entity.megalops.MegalopsAtlanticusEntity;
 import cn.mlus.bettervannilafishes.entity.negaprion.NegaprionAcutidensEntity;
 import cn.mlus.bettervannilafishes.entity.negaprion.NegaprionBrevirostrisEntity;
@@ -31,6 +36,7 @@ import cn.mlus.bettervannilafishes.entity.lionfish.PteroisRadiata;
 import cn.mlus.bettervannilafishes.entity.lionfish.PteroisLunulata;
 import cn.mlus.bettervannilafishes.entity.lionfish.PteroisVolitans;
 import cn.mlus.bettervannilafishes.entity.dermochelyscoriacea.DermochelysCoriacea;
+import cn.mlus.bettervannilafishes.entity.cheloniamydas.CheloniaMydas;
 import cn.mlus.bettervannilafishes.entity.pufferfish.TakifuguObscurus;
 import cn.mlus.bettervannilafishes.entity.pufferfish.DiodonHolocanthus;
 import cn.mlus.bettervannilafishes.entity.pufferfish.TakifuguXanthopterus;
@@ -104,6 +110,10 @@ public class BvfEntities {
             () -> EntityType.Builder.of(DermochelysCoriacea::new, MobCategory.CREATURE)
                     .sized(1.8F, 0.65F).clientTrackingRange(10)
                     .build(BetterVannilaFishes.prefix("dermochelys_coriacea").toString()));
+    public static final DeferredHolder<EntityType<?>,EntityType<CheloniaMydas>> CHELONIA_MYDAS = ENTITIES.register("chelonia_mydas",
+            () -> EntityType.Builder.of(CheloniaMydas::new, MobCategory.CREATURE)
+                    .sized(1.0F, 0.45F).clientTrackingRange(10)
+                    .build(BetterVannilaFishes.prefix("chelonia_mydas").toString()));
 
     public static final DeferredHolder<EntityType<?>,EntityType<DiodonHolocanthus>> DIODON_HOLOCANTHUS = ENTITIES.register("diodon_holocanthus",
             () -> EntityType.Builder.of(DiodonHolocanthus::new, MobCategory.WATER_AMBIENT)
@@ -142,6 +152,14 @@ public class BvfEntities {
             () -> EntityType.Builder.of(GaleocerdoCuvierEntity::new, MobCategory.WATER_AMBIENT)
                     .sized(2.5F,1.6F)
                     .build(BetterVannilaFishes.prefix("galeocerdo_cuvier").toString()));
+    public static final DeferredHolder<EntityType<?>, EntityType<IsurusOxyrinchusEntity>> ISURUS_OXYRINCHUS = ENTITIES.register("isurus_oxyrinchus",
+            () -> EntityType.Builder.of(IsurusOxyrinchusEntity::new, MobCategory.WATER_AMBIENT)
+                    .sized(2.5F,1.6F)
+                    .build(BetterVannilaFishes.prefix("isurus_oxyrinchus").toString()));
+    public static final DeferredHolder<EntityType<?>, EntityType<HeptranchiasPerloEntity>> HEPTRANCHIAS_PERLO = ENTITIES.register("heptranchias_perlo",
+            () -> EntityType.Builder.of(HeptranchiasPerloEntity::new, MobCategory.WATER_AMBIENT)
+                    .sized(0.8F, 0.4F)
+                    .build(BetterVannilaFishes.prefix("heptranchias_perlo").toString()));
     public static final DeferredHolder<EntityType<?>, EntityType<AlopiasVulpinusEntity>> ALOPIAS_VULPINUS = ENTITIES.register("alopias_vulpinus",
             () -> EntityType.Builder.of(AlopiasVulpinusEntity::new, MobCategory.WATER_AMBIENT)
                     .sized(1.8F, 0.8F)
@@ -170,6 +188,14 @@ public class BvfEntities {
             () -> EntityType.Builder.of(EpinephelusTukula::new, MobCategory.WATER_AMBIENT)
                     .sized(1.5F, 0.95F)
                     .build(BetterVannilaFishes.prefix("epinephelus_tukula").toString()));
+    public static final DeferredHolder<EntityType<?>,EntityType<LatimeriaChalumnae>> LATIMERIA_CHALUMNAE = ENTITIES.register("latimeria_chalumnae",
+            () -> EntityType.Builder.of(LatimeriaChalumnae::new, MobCategory.WATER_AMBIENT)
+                    .sized(1.2F, 0.8F)
+                    .build(BetterVannilaFishes.prefix("latimeria_chalumnae").toString()));
+    public static final DeferredHolder<EntityType<?>,EntityType<LatimeriaMenadoensis>> LATIMERIA_MENADOENSIS = ENTITIES.register("latimeria_menadoensis",
+            () -> EntityType.Builder.of(LatimeriaMenadoensis::new, MobCategory.WATER_AMBIENT)
+                    .sized(1.2F, 0.8F)
+                    .build(BetterVannilaFishes.prefix("latimeria_menadoensis").toString()));
 
     public static final DeferredHolder<EntityType<?>,EntityType<AcanthurusAchilles>> ACANTHURUS_ACHILLES = ENTITIES.register("acanthurus_achilles",
             () -> EntityType.Builder.of(AcanthurusAchilles::new, MobCategory.WATER_AMBIENT)
@@ -243,6 +269,10 @@ public class BvfEntities {
             () -> EntityType.Builder.of(CichlaOcellaris::new, MobCategory.WATER_AMBIENT)
                     .sized(0.6F, 0.4F)
                     .build(BetterVannilaFishes.prefix("cichla_ocellaris").toString()));
+    public static final DeferredHolder<EntityType<?>,EntityType<LutjanusSebaeEntity>> LUTJANUS_SEBAE = ENTITIES.register("lutjanus_sebae",
+            () -> EntityType.Builder.of(LutjanusSebaeEntity::new, MobCategory.WATER_AMBIENT)
+                    .sized(0.8F, 0.7F)
+                    .build(BetterVannilaFishes.prefix("lutjanus_sebae").toString()));
     public static final DeferredHolder<EntityType<?>,EntityType<ChannaMicropeltes>> CHANNA_MICROPELTES = ENTITIES.register("channa_micropeltes",
             () -> EntityType.Builder.of(ChannaMicropeltes::new, MobCategory.WATER_AMBIENT)
                     .sized(0.8F, 0.55F)
