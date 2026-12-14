@@ -25,6 +25,7 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfEntities.PTEROIS_LUNULATA.get(),"环纹蓑鲉");
         this.add(BvfEntities.PTEROIS_RADIATA.get(),"辐纹蓑鲉");
         this.add(BvfEntities.DERMOCHELYS_CORIACEA.get(),"棱皮龟");
+        this.add(BvfEntities.CHELONIA_MYDAS.get(),"绿海龟");
         this.add(BvfEntities.DIODON_HOLOCANTHUS.get(),"六斑刺鲀");
         this.add(BvfEntities.NAUTILUS_POMPILIUS.get(),"珍珠鹦鹉螺");
         this.add(BvfEntities.COMATULIDA.get(),"海羽星");
@@ -34,6 +35,10 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfEntities.KAJIKIA_AUDAX.get(),"条纹枪鱼");
         this.add(BvfEntities.NEMATISTIUS_PECTORALIS.get(),"丝帆鱼");
         this.add(BvfEntities.GALEOCERDO_CUVIER.get(),"居氏鼬鲨");
+        this.add(BvfEntities.ISURUS_OXYRINCHUS.get(),"尖吻鲭鲨");
+        this.add(BvfEntities.HEPTRANCHIAS_PERLO.get(),"尖吻七鳃鲨");
+        this.add(BvfEntities.LATIMERIA_CHALUMNAE.get(),"西印度洋矛尾鱼");
+        this.add(BvfEntities.LATIMERIA_MENADOENSIS.get(),"印尼矛尾鱼");
         this.add(BvfEntities.ALOPIAS_VULPINUS.get(),"狐形长尾鲨");
         this.add(BvfEntities.NEGAPRION_ACUTIDENS.get(),"尖鳍柠檬鲨");
         this.add(BvfEntities.NEGAPRION_BREVIROSTRIS.get(),"短吻柠檬鲨");
@@ -58,6 +63,7 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfEntities.CICHLA_PIQUITI.get(),"南美丽鱼");
         this.add(BvfEntities.CICHLA_PINIMA.get(),"松丽鱼");
         this.add(BvfEntities.CICHLA_OCELLARIS.get(),"眼点丽鱼");
+        this.add(BvfEntities.LUTJANUS_SEBAE.get(),"千年笛鲷");
         this.add(BvfEntities.CHANNA_MICROPELTES.get(),"小盾鳢");
         this.add(BvfEntities.CHANNA_ARGUS.get(),"乌鳢");
         this.add(BvfEntities.ELOPICHTHYS_BAMBUSA.get(),"鳡鱼");
@@ -102,9 +108,13 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.PTEROIS_LUNULATA_SPAWN_EGG.get(),"环纹蓑鲉生成蛋");
         this.add(BvfItems.PTEROIS_RADIATA_SPAWN_EGG.get(),"辐纹蓑鲉生成蛋");
         this.add(BvfItems.DERMOCHELYS_CORIACEA_SPAWN_EGG.get(),"棱皮龟生成蛋");
+        this.add(BvfItems.CHELONIA_MYDAS_SPAWN_EGG.get(),"绿海龟生成蛋");
         this.add(BvfItems.DERMOCHELYS_CORIACEA_BUCKET.get(),"桶装棱皮龟");
+        this.add(BvfItems.CHELONIA_MYDAS_BUCKET.get(),"桶装绿海龟");
         this.add(BvfItems.DERMOCHELYS_CORIACEA.get(),"棱皮龟");
+        this.add(BvfItems.CHELONIA_MYDAS.get(),"绿海龟");
         this.add(BvfItems.DERMOCHELYS_CORIACEA_SPECIMEN.get(),"棱皮龟标本");
+        this.add(BvfItems.CHELONIA_MYDAS_SPECIMEN.get(),"绿海龟标本");
         this.add(BvfItems.DIODON_HOLOCANTHUS_SPAWN_EGG.get(),"六斑刺豚生成蛋");
         this.add(BvfItems.NAUTILUS_POMPILIUS_SPAWN_EGG.get(),"鹦鹉螺生成蛋");
         this.add(BvfItems.COMATULIDA_SPAWN_EGG.get(),"海羽星生成蛋");
@@ -114,6 +124,10 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.KAJIKIA_AUDAX_SPAWN_EGG.get(),"条纹枪鱼生成蛋");
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_SPAWN_EGG.get(),"丝帆鱼生成蛋");
         this.add(BvfItems.GALEOCERDO_CUVIER_SPAWN_EGG.get(),"居氏鼬鲨生成蛋");
+        this.add(BvfItems.ISURUS_OXYRINCHUS_SPAWN_EGG.get(),"尖吻鲭鲨生成蛋");
+        this.add(BvfItems.HEPTRANCHIAS_PERLO_SPAWN_EGG.get(),"尖吻七鳃鲨生成蛋");
+        this.add(BvfItems.LATIMERIA_CHALUMNAE_SPAWN_EGG.get(),"西印度洋矛尾鱼生成蛋");
+        this.add(BvfItems.LATIMERIA_MENADOENSIS_SPAWN_EGG.get(),"印尼矛尾鱼生成蛋");
         this.add(BvfItems.ALOPIAS_VULPINUS_SPAWN_EGG.get(),"狐形长尾鲨生成蛋");
         this.add(BvfItems.NEGAPRION_ACUTIDENS_SPAWN_EGG.get(),"尖鳍柠檬鲨生成蛋");
         this.add(BvfItems.NEGAPRION_BREVIROSTRIS_SPAWN_EGG.get(),"短吻柠檬鲨生成蛋");
@@ -138,6 +152,7 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.CICHLA_PIQUITI_SPAWN_EGG.get(),"南美丽鱼生成蛋");
         this.add(BvfItems.CICHLA_PINIMA_SPAWN_EGG.get(),"松丽鱼生成蛋");
         this.add(BvfItems.CICHLA_OCELLARIS_SPAWN_EGG.get(),"眼点丽鱼生成蛋");
+        this.add(BvfItems.LUTJANUS_SEBAE_SPAWN_EGG.get(),"千年笛鲷生成蛋");
         this.add(BvfItems.CHANNA_MICROPELTES_SPAWN_EGG.get(),"小盾鳢生成蛋");
         this.add(BvfItems.CHANNA_ARGUS_SPAWN_EGG.get(),"乌鳢生成蛋");
         this.add(BvfItems.ELOPICHTHYS_BAMBUSA_SPAWN_EGG.get(),"鳡鱼生成蛋");
@@ -189,6 +204,10 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.KAJIKIA_AUDAX_BUCKET.get(),"条纹枪鱼桶");
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_BUCKET.get(),"丝帆鱼桶");
         this.add(BvfItems.GALEOCERDO_CUVIER_BUCKET.get(),"居氏鼬鲨桶");
+        this.add(BvfItems.ISURUS_OXYRINCHUS_BUCKET.get(),"尖吻鲭鲨桶");
+        this.add(BvfItems.HEPTRANCHIAS_PERLO_BUCKET.get(),"尖吻七鳃鲨桶");
+        this.add(BvfItems.LATIMERIA_CHALUMNAE_BUCKET.get(),"西印度洋矛尾鱼桶");
+        this.add(BvfItems.LATIMERIA_MENADOENSIS_BUCKET.get(),"印尼矛尾鱼桶");
         this.add(BvfItems.ALOPIAS_VULPINUS_BUCKET.get(),"狐形长尾鲨桶");
         this.add(BvfItems.NEGAPRION_ACUTIDENS_BUCKET.get(),"尖鳍柠檬鲨桶");
         this.add(BvfItems.NEGAPRION_BREVIROSTRIS_BUCKET.get(),"短吻柠檬鲨桶");
@@ -213,6 +232,7 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.CICHLA_PIQUITI_BUCKET.get(),"南美丽鱼桶");
         this.add(BvfItems.CICHLA_PINIMA_BUCKET.get(),"松丽鱼桶");
         this.add(BvfItems.CICHLA_OCELLARIS_BUCKET.get(),"眼点丽鱼桶");
+        this.add(BvfItems.LUTJANUS_SEBAE_BUCKET.get(),"千年笛鲷桶");
         this.add(BvfItems.CHANNA_MICROPELTES_BUCKET.get(),"小盾鳢桶");
         this.add(BvfItems.CHANNA_ARGUS_BUCKET.get(),"乌鳢桶");
         this.add(BvfItems.ELOPICHTHYS_BAMBUSA_BUCKET.get(),"鳡鱼桶");
@@ -261,6 +281,10 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.NEMATISTIUS_PECTORALIS.get(), "丝帆鱼");
         this.add(BvfItems.COOKED_NEMATISTIUS_PECTORALIS.get(),"熟丝帆鱼");
         this.add(BvfItems.GALEOCERDO_CUVIER.get(), "居氏鼬鲨");
+        this.add(BvfItems.ISURUS_OXYRINCHUS.get(), "尖吻鲭鲨");
+        this.add(BvfItems.HEPTRANCHIAS_PERLO.get(), "尖吻七鳃鲨");
+        this.add(BvfItems.LATIMERIA_CHALUMNAE.get(), "西印度洋矛尾鱼");
+        this.add(BvfItems.LATIMERIA_MENADOENSIS.get(), "印尼矛尾鱼");
         this.add(BvfItems.ALOPIAS_VULPINUS.get(), "狐形长尾鲨");
         this.add(BvfItems.COOKED_ALOPIAS_VULPINUS.get(),"熟狐形长尾鲨");
         this.add(BvfItems.NEGAPRION_ACUTIDENS.get(), "尖鳍柠檬鲨");
@@ -294,6 +318,7 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.CICHLA_PIQUITI.get(),"南美丽鱼");
         this.add(BvfItems.CICHLA_PINIMA.get(),"松丽鱼");
         this.add(BvfItems.CICHLA_OCELLARIS.get(),"眼点丽鱼");
+        this.add(BvfItems.LUTJANUS_SEBAE.get(),"千年笛鲷");
         this.add(BvfItems.CHANNA_MICROPELTES.get(),"小盾鳢");
         this.add(BvfItems.CHANNA_ARGUS.get(),"乌鳢");
         this.add(BvfItems.ELOPICHTHYS_BAMBUSA.get(),"鳡鱼");
@@ -341,6 +366,10 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.KAJIKIA_AUDAX_SPECIMEN.get(), "条纹枪鱼标本");
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_SPECIMEN.get(), "丝帆鱼标本");
         this.add(BvfItems.GALEOCERDO_CUVIER_SPECIMEN.get(), "居氏鼬鲨标本");
+        this.add(BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get(), "尖吻鲭鲨标本");
+        this.add(BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get(), "尖吻七鳃鲨标本");
+        this.add(BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN.get(), "西印度洋矛尾鱼标本");
+        this.add(BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN.get(), "印尼矛尾鱼标本");
         this.add(BvfItems.ALOPIAS_VULPINUS_SPECIMEN.get(), "狐形长尾鲨标本");
         this.add(BvfItems.NEGAPRION_ACUTIDENS_SPECIMEN.get(), "尖鳍柠檬鲨标本");
         this.add(BvfItems.NEGAPRION_BREVIROSTRIS_SPECIMEN.get(), "短吻柠檬鲨标本");
@@ -353,6 +382,7 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.CICHLA_PIQUITI_SPECIMEN.get(), "南美丽鱼标本");
         this.add(BvfItems.CICHLA_PINIMA_SPECIMEN.get(), "松丽鱼标本");
         this.add(BvfItems.CICHLA_OCELLARIS_SPECIMEN.get(), "眼点丽鱼标本");
+        this.add(BvfItems.LUTJANUS_SEBAE_SPECIMEN.get(), "千年笛鲷标本");
         this.add(BvfItems.CHANNA_MICROPELTES_SPECIMEN.get(), "小盾鳢标本");
         this.add(BvfItems.CHANNA_ARGUS_SPECIMEN.get(), "乌鳢标本");
         this.add(BvfItems.ELOPICHTHYS_BAMBUSA_SPECIMEN.get(), "鳡鱼标本");

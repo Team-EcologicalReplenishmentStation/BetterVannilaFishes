@@ -13,9 +13,16 @@ import org.jetbrains.annotations.NotNull;
 
 public class SharkMeleeAttackGoal extends MeleeAttackGoal {
     BvfWaterAnimal mob;
+    private final boolean causesBleeding;
+
     public SharkMeleeAttackGoal(BvfWaterAnimal pMob, double pSpeedModifier, boolean pFollowingTargetEvenIfNotSeen) {
+        this(pMob, pSpeedModifier, pFollowingTargetEvenIfNotSeen, true);
+    }
+
+    public SharkMeleeAttackGoal(BvfWaterAnimal pMob, double pSpeedModifier, boolean pFollowingTargetEvenIfNotSeen, boolean causesBleeding) {
         super(pMob, pSpeedModifier, pFollowingTargetEvenIfNotSeen);
         this.mob = pMob;
+        this.causesBleeding = causesBleeding;
     }
 
     @Override
@@ -63,9 +70,14 @@ public class SharkMeleeAttackGoal extends MeleeAttackGoal {
             if (target.isAlive() && this.mob.isWithinMeleeAttackRange(target)) {
                 this.mob.swing(InteractionHand.MAIN_HAND);
                 this.mob.doHurtTarget(target);
-                BvfBleedingEffect.giveBleedingEffect(target,2,5);
+                if (this.causesBleeding) {
+                    BvfBleedingEffect.giveBleedingEffect(target,2,5);
+                }
                 this.ticksUntilNextPathRecalculation = 60 + this.mob.getRandom().nextInt(10);
-                ((SharkNavigation)this.mob.getNavigation()).alterCreatePath(target,0,-1);
+                // Captured passengers may return the squid's navigation instead of their own.
+                if (this.mob.getNavigation() instanceof SharkNavigation navigation) {
+                    navigation.alterCreatePath(target, 0, -1);
+                }
             }
         });
     }

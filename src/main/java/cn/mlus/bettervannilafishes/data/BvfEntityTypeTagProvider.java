@@ -36,6 +36,7 @@ public class BvfEntityTypeTagProvider extends EntityTypeTagsProvider {
                 BvfEntities.CICHLA_KELBERI.get(),
                 BvfEntities.CICHLA_PINIMA.get(),
                 BvfEntities.CICHLA_OCELLARIS.get(),
+                BvfEntities.LUTJANUS_SEBAE.get(),
                 BvfEntities.AMPHIPRION_OCELLARIS.get(),
                 BvfEntities.AMPHIPRION_FRENATUS.get(),
                 BvfEntities.AMPHIPRION_POLYMNUS.get(),
@@ -79,6 +80,7 @@ public class BvfEntityTypeTagProvider extends EntityTypeTagsProvider {
                 BvfEntities.CICHLA_KELBERI.get(),
                 BvfEntities.CICHLA_PINIMA.get(),
                 BvfEntities.CICHLA_OCELLARIS.get(),
+                BvfEntities.LUTJANUS_SEBAE.get(),
                 BvfEntities.AMPHIPRION_OCELLARIS.get(),
                 BvfEntities.AMPHIPRION_FRENATUS.get(),
                 BvfEntities.AMPHIPRION_POLYMNUS.get(),
@@ -109,8 +111,13 @@ public class BvfEntityTypeTagProvider extends EntityTypeTagsProvider {
         this.tag(BvfTagKeys.PREDATOR).add(BvfEntities.CHANNA_ARGUS.get());
         this.tag(BvfTagKeys.PREDATOR).add(BvfEntities.ELOPICHTHYS_BAMBUSA.get());
         this.tag(BvfTagKeys.PREDATOR).add(BvfEntities.MEGALOPS_ATLANTICUS.get());
+        this.tag(BvfTagKeys.PREDATOR)
+                .add(BvfEntities.LATIMERIA_CHALUMNAE.get())
+                .add(BvfEntities.LATIMERIA_MENADOENSIS.get());
         this.tag(BvfTagKeys.TOP_PREDATOR)
                 .add(BvfEntities.GALEOCERDO_CUVIER.get())
+                .add(BvfEntities.ISURUS_OXYRINCHUS.get())
+                .add(BvfEntities.HEPTRANCHIAS_PERLO.get())
                 .add(BvfEntities.EPINEPHELUS_LANCEOLATUS.get())
                 .add(BvfEntities.EPINEPHELUS_ITAJARA.get())
                 .add(BvfEntities.EPINEPHELUS_TUKULA.get())

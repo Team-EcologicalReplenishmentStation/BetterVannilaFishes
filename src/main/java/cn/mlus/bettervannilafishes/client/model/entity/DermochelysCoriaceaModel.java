@@ -7,12 +7,16 @@ import net.minecraft.resources.ResourceLocation;
 public class DermochelysCoriaceaModel extends BvfModel<DermochelysCoriacea> {
     @Override
     public ResourceLocation getModelResource(DermochelysCoriacea entity) {
-        return BetterVannilaFishes.prefix("geo/entity/dermochelys_coriacea" + (entity.isBaby() ? "_baby" : "") + ".geo.json");
+        return BetterVannilaFishes.prefix("geo/entity/" + getResourceName() + (entity.isBaby() ? "_baby" : "") + ".geo.json");
     }
 
     @Override
     public ResourceLocation getAnimationResource(DermochelysCoriacea entity) {
-        return BetterVannilaFishes.prefix("animations/entity/dermochelys_coriacea" + (entity.isBaby() ? "_baby" : "") + ".animation.json");
+        return BetterVannilaFishes.prefix("animations/entity/" + getResourceName() + (entity.isBaby() ? "_baby" : "") + ".animation.json");
+    }
+
+    protected String getResourceName() {
+        return "dermochelys_coriacea";
     }
 
     @Override

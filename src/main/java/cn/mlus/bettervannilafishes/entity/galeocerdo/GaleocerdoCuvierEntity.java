@@ -130,7 +130,7 @@ public class GaleocerdoCuvierEntity extends BvfWaterAnimal implements BvfEntity<
         return Mob.createMobAttributes()
                 .add(Attributes.MAX_HEALTH, 80.0)
                 .add(Attributes.ATTACK_DAMAGE, 15)
-                .add(Attributes.MOVEMENT_SPEED,1.2)
+                .add(Attributes.MOVEMENT_SPEED,0.96)
                 .add(Attributes.FOLLOW_RANGE,64)
                 .add(NeoForgeMod.SWIM_SPEED,1);
     }

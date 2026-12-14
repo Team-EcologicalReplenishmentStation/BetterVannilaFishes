@@ -1,0 +1,6 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "bettervannilafishes:block/chelonia_mydas_specimen"
+  }
+}

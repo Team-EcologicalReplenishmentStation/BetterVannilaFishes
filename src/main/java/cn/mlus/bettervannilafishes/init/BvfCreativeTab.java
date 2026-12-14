@@ -26,15 +26,17 @@ public class BvfCreativeTab {
                output.accept(BvfItems.PTEROIS_LUNULATA_SPAWN_EGG.get());
                output.accept(BvfItems.PTEROIS_RADIATA_SPAWN_EGG.get());
                output.accept(BvfItems.DERMOCHELYS_CORIACEA_SPAWN_EGG.get());
-               output.accept(BvfItems.DERMOCHELYS_CORIACEA.get());
-               output.accept(BvfItems.DERMOCHELYS_CORIACEA_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
-               output.accept(BvfItems.DERMOCHELYS_CORIACEA_SPECIMEN.get());
+               output.accept(BvfItems.CHELONIA_MYDAS_SPAWN_EGG.get());
                output.accept(BvfItems.DIODON_HOLOCANTHUS_SPAWN_EGG.get());
                output.accept(BvfItems.NAUTILUS_POMPILIUS_SPAWN_EGG.get());
                output.accept(BvfItems.COMATULIDA_SPAWN_EGG.get());
                output.accept(BvfItems.KAJIKIA_AUDAX_SPAWN_EGG.get());
                output.accept(BvfItems.NEMATISTIUS_PECTORALIS_SPAWN_EGG.get());
                output.accept(BvfItems.GALEOCERDO_CUVIER_SPAWN_EGG.get());
+               output.accept(BvfItems.ISURUS_OXYRINCHUS_SPAWN_EGG.get());
+               output.accept(BvfItems.HEPTRANCHIAS_PERLO_SPAWN_EGG.get());
+               output.accept(BvfItems.LATIMERIA_CHALUMNAE_SPAWN_EGG.get());
+               output.accept(BvfItems.LATIMERIA_MENADOENSIS_SPAWN_EGG.get());
                output.accept(BvfItems.ALOPIAS_VULPINUS_SPAWN_EGG.get());
                output.accept(BvfItems.EPINEPHELUS_LANCEOLATUS_SPAWN_EGG.get());
                output.accept(BvfItems.EPINEPHELUS_ITAJARA_SPAWN_EGG.get());
@@ -51,6 +53,7 @@ public class BvfCreativeTab {
                output.accept(BvfItems.CICHLA_PIQUITI_SPAWN_EGG.get());
                output.accept(BvfItems.CICHLA_PINIMA_SPAWN_EGG.get());
                output.accept(BvfItems.CICHLA_OCELLARIS_SPAWN_EGG.get());
+               output.accept(BvfItems.LUTJANUS_SEBAE_SPAWN_EGG.get());
                output.accept(BvfItems.AMPHIPRION_OCELLARIS_SPAWN_EGG.get());
                output.accept(BvfItems.AMPHIPRION_BIACULEATUS_SPAWN_EGG.get());
                output.accept(BvfItems.AMPHIPRION_POLYMNUS_SPAWN_EGG.get());
@@ -111,6 +114,10 @@ public class BvfCreativeTab {
                output.accept(BvfItems.KAJIKIA_AUDAX_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.NEMATISTIUS_PECTORALIS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.GALEOCERDO_CUVIER_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.ISURUS_OXYRINCHUS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.HEPTRANCHIAS_PERLO_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.LATIMERIA_CHALUMNAE_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.LATIMERIA_MENADOENSIS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.ALOPIAS_VULPINUS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.EPINEPHELUS_LANCEOLATUS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.EPINEPHELUS_ITAJARA_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
@@ -127,6 +134,7 @@ public class BvfCreativeTab {
                output.accept(BvfItems.CICHLA_PIQUITI_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.CICHLA_PINIMA_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.CICHLA_OCELLARIS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.LUTJANUS_SEBAE_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.AMPHIPRION_OCELLARIS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.AMPHIPRION_BIACULEATUS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.AMPHIPRION_POLYMNUS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
@@ -169,6 +177,9 @@ public class BvfCreativeTab {
                output.accept(BvfItems.ZHIKONG_SCALLOP_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.BAY_SCALLOP_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.YESSO_SCALLOP_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.DERMOCHELYS_CORIACEA_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.CHELONIA_MYDAS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+
                 //Food
                output.accept(BvfItems.MELANOGRAMMUS_AEGLEFINUS.get());
                output.accept(BvfItems.GADUS_MORHUA.get());
@@ -187,6 +198,8 @@ public class BvfCreativeTab {
                output.accept(BvfItems.NEMATISTIUS_PECTORALIS.get());
                output.accept(BvfItems.COOKED_NEMATISTIUS_PECTORALIS.get());
                output.accept(BvfItems.GALEOCERDO_CUVIER.get());
+               output.accept(BvfItems.ISURUS_OXYRINCHUS.get());
+               output.accept(BvfItems.HEPTRANCHIAS_PERLO.get());
                output.accept(BvfItems.ALOPIAS_VULPINUS.get());
                output.accept(BvfItems.COOKED_ALOPIAS_VULPINUS.get());
                output.accept(BvfItems.NEGAPRION_ACUTIDENS.get());
@@ -196,6 +209,8 @@ public class BvfCreativeTab {
                output.accept(BvfItems.EPINEPHELUS_LANCEOLATUS.get());
                output.accept(BvfItems.EPINEPHELUS_ITAJARA.get());
                output.accept(BvfItems.EPINEPHELUS_TUKULA.get());
+               output.accept(BvfItems.LATIMERIA_CHALUMNAE.get());
+               output.accept(BvfItems.LATIMERIA_MENADOENSIS.get());
                output.accept(BvfItems.COOKED_EPINEPHELUS.get());
                output.accept(BvfItems.SHARK_FIN.get());
                output.accept(BvfItems.ACANTHURUS_ACHILLES.get());
@@ -210,6 +225,7 @@ public class BvfCreativeTab {
                output.accept(BvfItems.CICHLA_PIQUITI.get());
                output.accept(BvfItems.CICHLA_PINIMA.get());
                output.accept(BvfItems.CICHLA_OCELLARIS.get());
+               output.accept(BvfItems.LUTJANUS_SEBAE.get());
                output.accept(BvfItems.AMPHIPRION_OCELLARIS.get());
                output.accept(BvfItems.AMPHIPRION_BIACULEATUS.get());
                output.accept(BvfItems.AMPHIPRION_POLYMNUS.get());
@@ -258,6 +274,8 @@ public class BvfCreativeTab {
                output.accept(BvfItems.HYPOPHTHALMICHTHYS_NOBILIS.get());
                output.accept(BvfItems.COOKED_HYPOPHTHALMICHTHYS_NOBILIS.get());
                output.accept(BvfItems.SCALLOP_MEAT.get());
+               output.accept(BvfItems.DERMOCHELYS_CORIACEA.get());
+               output.accept(BvfItems.CHELONIA_MYDAS.get());
                 //Specimen
                output.accept(BvfItems.MELANOGRAMMUS_AEGLEFINUS_SPECIMEN.get());
                output.accept(BvfItems.GADUS_MORHUA_SPECIMEN.get());
@@ -268,6 +286,10 @@ public class BvfCreativeTab {
                output.accept(BvfItems.KAJIKIA_AUDAX_SPECIMEN.get());
                output.accept(BvfItems.NEMATISTIUS_PECTORALIS_SPECIMEN.get());
                output.accept(BvfItems.GALEOCERDO_CUVIER_SPECIMEN.get());
+               output.accept(BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get());
+               output.accept(BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get());
+               output.accept(BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN.get());
+               output.accept(BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN.get());
                output.accept(BvfItems.ALOPIAS_VULPINUS_SPECIMEN.get());
                output.accept(BvfItems.EPINEPHELUS_LANCEOLATUS_SPECIMEN.get());
                output.accept(BvfItems.EPINEPHELUS_ITAJARA_SPECIMEN.get());
@@ -278,6 +300,7 @@ public class BvfCreativeTab {
                output.accept(BvfItems.CICHLA_PIQUITI_SPECIMEN.get());
                output.accept(BvfItems.CICHLA_PINIMA_SPECIMEN.get());
                output.accept(BvfItems.CICHLA_OCELLARIS_SPECIMEN.get());
+               output.accept(BvfItems.LUTJANUS_SEBAE_SPECIMEN.get());
                output.accept(BvfItems.CHANNA_MICROPELTES_SPECIMEN.get());
                output.accept(BvfItems.CHANNA_ARGUS_SPECIMEN.get());
                output.accept(BvfItems.ELOPICHTHYS_BAMBUSA_SPECIMEN.get());
@@ -329,6 +352,8 @@ public class BvfCreativeTab {
                output.accept(BvfItems.AMPHIPRION_MELANOPUS_SPECIMEN.get());
                output.accept(BvfItems.AMPHIPRION_TRICINCTUS_SPECIMEN.get());
                output.accept(BvfItems.ENCHANTED_PUFFERFISH.get());
+               output.accept(BvfItems.DERMOCHELYS_CORIACEA_SPECIMEN.get());
+               output.accept(BvfItems.CHELONIA_MYDAS_SPECIMEN.get());
             }).build());
 
     public static void register(IEventBus eventBus) {

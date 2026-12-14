@@ -27,6 +27,7 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.PTEROIS_LUNULATA_SPAWN_EGG.get());
         this.simpleItem(BvfItems.PTEROIS_RADIATA_SPAWN_EGG.get());
         this.simpleItem(BvfItems.DERMOCHELYS_CORIACEA_SPAWN_EGG.get());
+        this.simpleItem(BvfItems.CHELONIA_MYDAS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.DIODON_HOLOCANTHUS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.NAUTILUS_POMPILIUS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.COMATULIDA_SPAWN_EGG.get());
@@ -36,6 +37,10 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.KAJIKIA_AUDAX_SPAWN_EGG.get());
         this.simpleItem(BvfItems.NEMATISTIUS_PECTORALIS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.GALEOCERDO_CUVIER_SPAWN_EGG.get());
+        this.simpleItem(BvfItems.ISURUS_OXYRINCHUS_SPAWN_EGG.get());
+        this.simpleItem(BvfItems.HEPTRANCHIAS_PERLO_SPAWN_EGG.get());
+        this.simpleItem(BvfItems.LATIMERIA_CHALUMNAE_SPAWN_EGG.get());
+        this.simpleItem(BvfItems.LATIMERIA_MENADOENSIS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.ALOPIAS_VULPINUS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.NEGAPRION_ACUTIDENS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.NEGAPRION_BREVIROSTRIS_SPAWN_EGG.get());
@@ -60,6 +65,7 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.CICHLA_PIQUITI_SPAWN_EGG.get());
         this.simpleItem(BvfItems.CICHLA_PINIMA_SPAWN_EGG.get());
         this.simpleItem(BvfItems.CICHLA_OCELLARIS_SPAWN_EGG.get());
+        this.simpleItem(BvfItems.LUTJANUS_SEBAE_SPAWN_EGG.get());
         this.simpleItem(BvfItems.CHANNA_MICROPELTES_SPAWN_EGG.get());
         this.simpleItem(BvfItems.CHANNA_ARGUS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.ELOPICHTHYS_BAMBUSA_SPAWN_EGG.get());
@@ -111,6 +117,10 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.KAJIKIA_AUDAX_BUCKET.get());
         this.simpleItem(BvfItems.NEMATISTIUS_PECTORALIS_BUCKET.get());
         this.simpleItem(BvfItems.GALEOCERDO_CUVIER_BUCKET.get());
+        this.simpleItem(BvfItems.ISURUS_OXYRINCHUS_BUCKET.get());
+        this.simpleItem(BvfItems.HEPTRANCHIAS_PERLO_BUCKET.get());
+        this.simpleItem(BvfItems.LATIMERIA_CHALUMNAE_BUCKET.get());
+        this.simpleItem(BvfItems.LATIMERIA_MENADOENSIS_BUCKET.get());
         this.simpleItem(BvfItems.ALOPIAS_VULPINUS_BUCKET.get());
         this.simpleItem(BvfItems.NEGAPRION_ACUTIDENS_BUCKET.get());
         this.simpleItem(BvfItems.NEGAPRION_BREVIROSTRIS_BUCKET.get());
@@ -135,6 +145,7 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.CICHLA_PIQUITI_BUCKET.get());
         this.simpleItem(BvfItems.CICHLA_PINIMA_BUCKET.get());
         this.simpleItem(BvfItems.CICHLA_OCELLARIS_BUCKET.get());
+        this.simpleItem(BvfItems.LUTJANUS_SEBAE_BUCKET.get());
         this.simpleItem(BvfItems.CHANNA_MICROPELTES_BUCKET.get());
         this.simpleItem(BvfItems.CHANNA_ARGUS_BUCKET.get());
         this.simpleItem(BvfItems.ELOPICHTHYS_BAMBUSA_BUCKET.get());
@@ -185,6 +196,10 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.NEMATISTIUS_PECTORALIS.get());
         this.simpleItem(BvfItems.COOKED_NEMATISTIUS_PECTORALIS.get());
         this.simpleItem(BvfItems.GALEOCERDO_CUVIER.get());
+        this.simpleItem(BvfItems.ISURUS_OXYRINCHUS.get());
+        this.simpleItem(BvfItems.HEPTRANCHIAS_PERLO.get());
+        this.simpleItem(BvfItems.LATIMERIA_CHALUMNAE.get());
+        this.simpleItem(BvfItems.LATIMERIA_MENADOENSIS.get());
         this.simpleItem(BvfItems.ALOPIAS_VULPINUS.get());
         this.simpleItem(BvfItems.COOKED_ALOPIAS_VULPINUS.get());
         this.simpleItem(BvfItems.NEGAPRION_ACUTIDENS.get());
@@ -218,6 +233,7 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.CICHLA_PIQUITI.get());
         this.simpleItem(BvfItems.CICHLA_PINIMA.get());
         this.simpleItem(BvfItems.CICHLA_OCELLARIS.get());
+        this.simpleItem(BvfItems.LUTJANUS_SEBAE.get());
         this.simpleItem(BvfItems.CHANNA_MICROPELTES.get());
         this.simpleItem(BvfItems.CHANNA_ARGUS.get());
         this.simpleItem(BvfItems.ELOPICHTHYS_BAMBUSA.get());
@@ -266,6 +282,10 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.KAJIKIA_AUDAX_SPECIMEN.get());
         this.simpleItem(BvfItems.NEMATISTIUS_PECTORALIS_SPECIMEN.get());
         this.simpleItem(BvfItems.GALEOCERDO_CUVIER_SPECIMEN.get());
+        this.simpleItem(BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get());
+        this.simpleItem(BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get());
+        this.simpleItem(BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN.get());
+        this.simpleItem(BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN.get());
         this.simpleItem(BvfItems.ALOPIAS_VULPINUS_SPECIMEN.get());
         this.simpleItem(BvfItems.NEGAPRION_ACUTIDENS_SPECIMEN.get());
         this.simpleItem(BvfItems.NEGAPRION_BREVIROSTRIS_SPECIMEN.get());
@@ -278,6 +298,7 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.CICHLA_PIQUITI_SPECIMEN.get());
         this.simpleItem(BvfItems.CICHLA_PINIMA_SPECIMEN.get());
         this.simpleItem(BvfItems.CICHLA_OCELLARIS_SPECIMEN.get());
+        this.simpleItem(BvfItems.LUTJANUS_SEBAE_SPECIMEN.get());
         this.simpleItem(BvfItems.CHANNA_MICROPELTES_SPECIMEN.get());
         this.simpleItem(BvfItems.CHANNA_ARGUS_SPECIMEN.get());
         this.simpleItem(BvfItems.ELOPICHTHYS_BAMBUSA_SPECIMEN.get());
@@ -327,8 +348,11 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.AMPHIPRION_MELANOPUS_SPECIMEN.get());
         this.simpleItem(BvfItems.AMPHIPRION_TRICINCTUS_SPECIMEN.get());
         this.simpleItem(BvfItems.DERMOCHELYS_CORIACEA_SPECIMEN.get());
+        this.simpleItem(BvfItems.CHELONIA_MYDAS_SPECIMEN.get());
         this.simpleItem(BvfItems.DERMOCHELYS_CORIACEA_BUCKET.get());
+        this.simpleItem(BvfItems.CHELONIA_MYDAS_BUCKET.get());
         this.simpleItem(BvfItems.DERMOCHELYS_CORIACEA.get());
+        this.simpleItem(BvfItems.CHELONIA_MYDAS.get());
     }
 
     private void simpleItem(Item item) {

@@ -93,7 +93,7 @@ public class AlopiasVulpinusEntity extends BvfWaterAnimal implements BvfEntity<A
         return Mob.createMobAttributes()
                 .add(Attributes.MAX_HEALTH, 60)
                 .add(Attributes.ATTACK_DAMAGE, 10)
-                .add(Attributes.MOVEMENT_SPEED, 1.2)
+                .add(Attributes.MOVEMENT_SPEED, 0.96)
                 .add(Attributes.FOLLOW_RANGE, 32)
                 .add(NeoForgeMod.SWIM_SPEED, 0.72);
     }

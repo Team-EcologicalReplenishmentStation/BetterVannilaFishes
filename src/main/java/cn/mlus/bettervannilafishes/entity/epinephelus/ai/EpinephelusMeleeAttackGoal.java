@@ -64,7 +64,10 @@ public class EpinephelusMeleeAttackGoal extends MeleeAttackGoal {
                 this.mob.doHurtTarget(target);
                 BvfBleedingEffect.giveBleedingEffect(target,1,4);
                 this.ticksUntilNextPathRecalculation = 60 + this.mob.getRandom().nextInt(10);
-                ((SharkNavigation)this.mob.getNavigation()).alterCreatePath(target,0,-1);
+                // Captured passengers may return the squid's navigation instead of their own.
+                if (this.mob.getNavigation() instanceof SharkNavigation navigation) {
+                    navigation.alterCreatePath(target, 0, -1);
+                }
             }
         });
     }

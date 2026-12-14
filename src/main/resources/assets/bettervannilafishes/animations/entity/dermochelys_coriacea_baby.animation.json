@@ -531,6 +531,11 @@
 							"lerp_mode": "catmullrom"
 						}
 					}
+				},
+				"root": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					}
 				}
 			}
 		},
@@ -1437,6 +1442,16 @@
 				"Right_fin2": {
 					"rotation": {
 						"vector": ["-math.sin(query.anim_time*180*3-30)*5", "math.cos(query.anim_time*180*3-30)*10", "math.sin(query.anim_time*180*3-60)*10"]
+					}
+				},
+				"root": {
+					"rotation": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"head": {
+					"rotation": {
+						"vector": [0, 0, 0]
 					}
 				}
 			}

@@ -133,8 +133,19 @@ public abstract class BvfEpinephelusEntity extends BvfWaterAnimal implements Bvf
         this.goalSelector.addGoal(1, new EpinephelusMeleeAttackGoal(this, 2, false));
         this.goalSelector.addGoal(1, new MoveTowardsFoodGoal(this, 1.2f, 20f));
 
-        this.targetSelector.addGoal(1, new HurtByTargetGoal(this));
-        this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, AbstractFish.class, 500, true, false, Entity::isInWater));
+        if (this.canRetaliate()) {
+            this.targetSelector.addGoal(1, new HurtByTargetGoal(this));
+        }
+        this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, AbstractFish.class, 500, true, false,
+                target -> target instanceof AbstractFish fish && fish.isInWater() && canHunt(fish)));
+    }
+
+    protected boolean canRetaliate() {
+        return true;
+    }
+
+    protected boolean canHunt(AbstractFish fish) {
+        return true;
     }
 
     @Override

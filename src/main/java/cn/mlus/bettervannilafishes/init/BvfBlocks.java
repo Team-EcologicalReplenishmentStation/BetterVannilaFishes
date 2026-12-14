@@ -28,6 +28,10 @@ public class BvfBlocks {
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.NEMATISTIUS_PECTORALIS_SPECIMEN));
     public static final DeferredHolder<Block,Block> GALEOCERDO_CUVIER_SPECIMEN = BLOCKS.register("galeocerdo_cuvier_specimen",
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.GALEOCERDO_CUVIER_SPECIMEN));
+    public static final DeferredHolder<Block,Block> ISURUS_OXYRINCHUS_SPECIMEN = BLOCKS.register("isurus_oxyrinchus_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.ISURUS_OXYRINCHUS_SPECIMEN));
+    public static final DeferredHolder<Block,Block> HEPTRANCHIAS_PERLO_SPECIMEN = BLOCKS.register("heptranchias_perlo_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.HEPTRANCHIAS_PERLO_SPECIMEN));
     public static final DeferredHolder<Block,Block> ALOPIAS_VULPINUS_SPECIMEN = BLOCKS.register("alopias_vulpinus_specimen",
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.ALOPIAS_VULPINUS_SPECIMEN));
     public static final DeferredHolder<Block,Block> NEGAPRION_ACUTIDENS_SPECIMEN = BLOCKS.register("negaprion_acutidens_specimen",
@@ -40,6 +44,10 @@ public class BvfBlocks {
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.EPINEPHELUS_ITAJARA_SPECIMEN));
     public static final DeferredHolder<Block,Block> EPINEPHELUS_TUKULA_SPECIMEN = BLOCKS.register("epinephelus_tukula_specimen",
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.EPINEPHELUS_TUKULA_SPECIMEN));
+    public static final DeferredHolder<Block,Block> LATIMERIA_CHALUMNAE_SPECIMEN = BLOCKS.register("latimeria_chalumnae_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.LATIMERIA_CHALUMNAE_SPECIMEN));
+    public static final DeferredHolder<Block,Block> LATIMERIA_MENADOENSIS_SPECIMEN = BLOCKS.register("latimeria_menadoensis_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.LATIMERIA_MENADOENSIS_SPECIMEN));
     public static final DeferredHolder<Block,Block> CICHLA_ORINOCENSIS_SPECIMEN = BLOCKS.register("cichla_orinocensis_specimen",
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.CICHLA_ORINOCENSIS_SPECIMEN));
     public static final DeferredHolder<Block,Block> CICHLA_JARIINA_SPECIMEN = BLOCKS.register("cichla_jariina_specimen",
@@ -52,6 +60,8 @@ public class BvfBlocks {
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.CICHLA_PINIMA_SPECIMEN));
     public static final DeferredHolder<Block,Block> CICHLA_OCELLARIS_SPECIMEN = BLOCKS.register("cichla_ocellaris_specimen",
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.CICHLA_OCELLARIS_SPECIMEN));
+    public static final DeferredHolder<Block,Block> LUTJANUS_SEBAE_SPECIMEN = BLOCKS.register("lutjanus_sebae_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.LUTJANUS_SEBAE_SPECIMEN));
     public static final DeferredHolder<Block,Block> CHANNA_MICROPELTES_SPECIMEN = BLOCKS.register("channa_micropeltes_specimen",
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.CHANNA_MICROPELTES_SPECIMEN));
     public static final DeferredHolder<Block,Block> CHANNA_ARGUS_SPECIMEN = BLOCKS.register("channa_argus_specimen",
@@ -150,6 +160,8 @@ public class BvfBlocks {
             () -> new SmallFishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.AMPHIPRION_TRICINCTUS_SPECIMEN));
     public static final DeferredHolder<Block,Block> DERMOCHELYS_CORIACEA_SPECIMEN = BLOCKS.register("dermochelys_coriacea_specimen",
             () -> new SmallFishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.DERMOCHELYS_CORIACEA_SPECIMEN));
+    public static final DeferredHolder<Block,Block> CHELONIA_MYDAS_SPECIMEN = BLOCKS.register("chelonia_mydas_specimen",
+            () -> new SmallFishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.CHELONIA_MYDAS_SPECIMEN));
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);

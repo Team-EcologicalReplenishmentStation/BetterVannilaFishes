@@ -15,6 +15,7 @@ public class BvfTagKeys {
     public static final TagKey<EntityType<?>> TOP_PREDATOR = createEntityTypeTag("top_predator");
     public static final TagKey<Biome> COD_OCEANS = createBiomeTag("cod_oceans");
     public static final TagKey<Biome> WARM_OCEANS = createBiomeTag("warm_oceans");
+    public static final TagKey<Biome> DEEP_WARM_OCEANS = createBiomeTag("deep_warm_oceans");
     public static final TagKey<Biome> DEEP_COLD_OR_FROZEN_OCEANS = createBiomeTag("deep_cold_or_frozen_oceans");
 
     public BvfTagKeys() {

@@ -83,8 +83,8 @@ public abstract class BvfSurgeonfishEntity extends BvfAbstractFish implements Bv
     public static AttributeSupplier.@NotNull Builder createAttributes() {
         return Mob.createMobAttributes()
                 .add(Attributes.MAX_HEALTH, 6.0)
-                .add(Attributes.MOVEMENT_SPEED, 0.4)
-                .add(NeoForgeMod.SWIM_SPEED, 0.6);
+                .add(Attributes.MOVEMENT_SPEED, 0.5)
+                .add(NeoForgeMod.SWIM_SPEED, 0.7);
     }
 
     public abstract @NotNull ItemStack getBucketItemStack();

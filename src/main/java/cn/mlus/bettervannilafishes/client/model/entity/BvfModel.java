@@ -7,6 +7,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Mob;
 import software.bernie.geckolib.animatable.GeoAnimatable;
 import software.bernie.geckolib.animation.AnimationState;
+import software.bernie.geckolib.cache.object.GeoBone;
 import software.bernie.geckolib.model.GeoModel;
 
 public class BvfModel<T extends Mob & GeoAnimatable & BvfEntity<T>> extends GeoModel<T> {
@@ -30,5 +31,9 @@ public class BvfModel<T extends Mob & GeoAnimatable & BvfEntity<T>> extends GeoM
         super.setCustomAnimations(animatable, instanceId, animationState);
         animatable.getAnimator().setPartialTick(animationState.getPartialTick());
         animatable.getAnimator().animate(this, animationState);
+        // Allow GeckoLib to reset bones before the next frame adds custom offsets.
+        for (GeoBone bone : getAnimationProcessor().getRegisteredBones()) {
+            bone.resetStateChanges();
+        }
     }
 }

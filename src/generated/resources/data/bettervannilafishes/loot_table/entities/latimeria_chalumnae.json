@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        { "type": "minecraft:item", "name": "bettervannilafishes:latimeria_chalumnae" }
+      ]
+    }
+  ],
+  "random_sequence": "bettervannilafishes:entities/latimeria_chalumnae"
+}

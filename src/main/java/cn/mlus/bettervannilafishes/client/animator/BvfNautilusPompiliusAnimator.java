@@ -18,11 +18,10 @@ public class BvfNautilusPompiliusAnimator extends GeneralAnimator<NautilusPompil
     }
 
     protected void animBody(GeoModel<NautilusPompiliusEntity> model){
-        GeoBone body = model.getBone("root").get();
-        if(entity.isInWater() && entity.getFeedingTick() > 0){
-            body.setRotY((float) Math.min(Math.PI, Math.PI / 40 * entity.getFeedingTick()));
-        }else {
-            body.setRotY((float) Math.max(0, Math.PI / 40 * entity.getFeedingTick()));
+        if (entity.isInWater() && entity.getFeedingTick() > 0) {
+            GeoBone body = model.getBone("root").get();
+            float feedingYaw = (float) Math.min(Math.PI, Math.PI / 40 * entity.getFeedingTick());
+            body.setRotY(body.getRotY() + feedingYaw);
         }
     }
 }

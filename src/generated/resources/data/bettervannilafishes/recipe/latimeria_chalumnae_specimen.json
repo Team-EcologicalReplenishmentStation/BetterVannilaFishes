@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "bettervannilafishes:latimeria_chalumnae" },
+    { "item": "minecraft:honeycomb" }
+  ],
+  "result": { "count": 1, "id": "bettervannilafishes:latimeria_chalumnae_specimen" }
+}
