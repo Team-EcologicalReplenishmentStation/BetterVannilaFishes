@@ -27,6 +27,7 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfEntities.PTEROIS_LUNULATA.get(),"Pterois lunulata");
         this.add(BvfEntities.PTEROIS_RADIATA.get(),"Pterois radiata");
         this.add(BvfEntities.DERMOCHELYS_CORIACEA.get(),"Dermochelys coriacea");
+        this.add(BvfEntities.CHELONIA_MYDAS.get(),"Green Sea Turtle");
         this.add(BvfEntities.DIODON_HOLOCANTHUS.get(),"Diodon holocanthus");
         this.add(BvfEntities.NAUTILUS_POMPILIUS.get(),"NautilusPompilius pompilius");
         this.add(BvfEntities.COMATULIDA.get(),"Comatulida");
@@ -36,6 +37,10 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfEntities.KAJIKIA_AUDAX.get(),"Kajikia audax");
         this.add(BvfEntities.NEMATISTIUS_PECTORALIS.get(),"Nematistius pectoralis");
         this.add(BvfEntities.GALEOCERDO_CUVIER.get(),"Galeocerdo cuvier");
+        this.add(BvfEntities.ISURUS_OXYRINCHUS.get(),"Isurus oxyrinchus");
+        this.add(BvfEntities.HEPTRANCHIAS_PERLO.get(),"Heptranchias perlo");
+        this.add(BvfEntities.LATIMERIA_CHALUMNAE.get(),"West Indian Ocean coelacanth");
+        this.add(BvfEntities.LATIMERIA_MENADOENSIS.get(),"Indonesian coelacanth");
         this.add(BvfEntities.ALOPIAS_VULPINUS.get(),"Alopias vulpinus");
         this.add(BvfEntities.NEGAPRION_ACUTIDENS.get(),"Negaprion acutidens");
         this.add(BvfEntities.NEGAPRION_BREVIROSTRIS.get(),"Negaprion brevirostris");
@@ -60,6 +65,7 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfEntities.CICHLA_PIQUITI.get(),"Cichla piquiti");
         this.add(BvfEntities.CICHLA_PINIMA.get(),"Cichla pinima");
         this.add(BvfEntities.CICHLA_OCELLARIS.get(),"Cichla ocellaris");
+        this.add(BvfEntities.LUTJANUS_SEBAE.get(),"Lutjanus sebae");
         this.add(BvfEntities.CHANNA_MICROPELTES.get(),"Channa micropeltes");
         this.add(BvfEntities.CHANNA_ARGUS.get(),"Channa argus");
         this.add(BvfEntities.ELOPICHTHYS_BAMBUSA.get(),"Elopichthys bambusa");
@@ -104,9 +110,13 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.PTEROIS_LUNULATA_SPAWN_EGG.get(),"Ringed Lionfish Spawn Egg");
         this.add(BvfItems.PTEROIS_RADIATA_SPAWN_EGG.get(),"Radiant Lionfish Spawn Egg");
         this.add(BvfItems.DERMOCHELYS_CORIACEA_SPAWN_EGG.get(),"Dermochelys coriacea Spawn Egg");
+        this.add(BvfItems.CHELONIA_MYDAS_SPAWN_EGG.get(),"Green Sea Turtle Spawn Egg");
         this.add(BvfItems.DERMOCHELYS_CORIACEA_BUCKET.get(),"Dermochelys coriacea Bucket");
+        this.add(BvfItems.CHELONIA_MYDAS_BUCKET.get(),"Green Sea Turtle Bucket");
         this.add(BvfItems.DERMOCHELYS_CORIACEA.get(),"Dermochelys coriacea");
+        this.add(BvfItems.CHELONIA_MYDAS.get(),"Green Sea Turtle");
         this.add(BvfItems.DERMOCHELYS_CORIACEA_SPECIMEN.get(),"Dermochelys coriacea Specimen");
+        this.add(BvfItems.CHELONIA_MYDAS_SPECIMEN.get(),"Green Sea Turtle Specimen");
         this.add(BvfItems.DIODON_HOLOCANTHUS_SPAWN_EGG.get(),"Porcupine Fish Spawn Egg");
         this.add(BvfItems.COMATULIDA_SPAWN_EGG.get(),"Feather Star Spawn Egg");
         this.add(BvfItems.ZHIKONG_SCALLOP_SPAWN_EGG.get(),"Chlamys farreri Spawn Egg");
@@ -115,6 +125,10 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.KAJIKIA_AUDAX_SPAWN_EGG.get(),"KajikiaAudax Spawn Egg");
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_SPAWN_EGG.get(),"NematistiusPectoralis Spawn Egg");
         this.add(BvfItems.GALEOCERDO_CUVIER_SPAWN_EGG.get(),"Tiger Shark Spawn Egg");
+        this.add(BvfItems.ISURUS_OXYRINCHUS_SPAWN_EGG.get(),"Shortfin Mako Shark Spawn Egg");
+        this.add(BvfItems.HEPTRANCHIAS_PERLO_SPAWN_EGG.get(),"Sharpnose Sevengill Shark Spawn Egg");
+        this.add(BvfItems.LATIMERIA_CHALUMNAE_SPAWN_EGG.get(),"West Indian Ocean Coelacanth Spawn Egg");
+        this.add(BvfItems.LATIMERIA_MENADOENSIS_SPAWN_EGG.get(),"Indonesian Coelacanth Spawn Egg");
         this.add(BvfItems.ALOPIAS_VULPINUS_SPAWN_EGG.get(),"Common Thresher Shark Spawn Egg");
         this.add(BvfItems.NEGAPRION_ACUTIDENS_SPAWN_EGG.get(),"Sicklefin Lemon Shark Spawn Egg");
         this.add(BvfItems.NEGAPRION_BREVIROSTRIS_SPAWN_EGG.get(),"Lemon Shark Spawn Egg");
@@ -140,6 +154,7 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.CICHLA_PIQUITI_SPAWN_EGG.get(),"Saddle Cichlid Spawn Egg");
         this.add(BvfItems.CICHLA_PINIMA_SPAWN_EGG.get(),"Paraguay Eartheater Spawn Egg");
         this.add(BvfItems.CICHLA_OCELLARIS_SPAWN_EGG.get(),"Oscar Spawn Egg");
+        this.add(BvfItems.LUTJANUS_SEBAE_SPAWN_EGG.get(),"Red Emperor Spawn Egg");
         this.add(BvfItems.CHANNA_MICROPELTES_SPAWN_EGG.get(),"Channa micropeltes Spawn Egg");
         this.add(BvfItems.CHANNA_ARGUS_SPAWN_EGG.get(),"Channa argus Spawn Egg");
         this.add(BvfItems.ELOPICHTHYS_BAMBUSA_SPAWN_EGG.get(),"Elopichthys bambusa Spawn Egg");
@@ -191,6 +206,10 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.KAJIKIA_AUDAX_BUCKET.get(),"KajikiaAudax Bucket");
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_BUCKET.get(),"NematistiusPectoralis Bucket");
         this.add(BvfItems.GALEOCERDO_CUVIER_BUCKET.get(),"Tiger Shark Bucket");
+        this.add(BvfItems.ISURUS_OXYRINCHUS_BUCKET.get(),"Shortfin Mako Shark Bucket");
+        this.add(BvfItems.HEPTRANCHIAS_PERLO_BUCKET.get(),"Sharpnose Sevengill Shark Bucket");
+        this.add(BvfItems.LATIMERIA_CHALUMNAE_BUCKET.get(),"West Indian Ocean Coelacanth Bucket");
+        this.add(BvfItems.LATIMERIA_MENADOENSIS_BUCKET.get(),"Indonesian Coelacanth Bucket");
         this.add(BvfItems.ALOPIAS_VULPINUS_BUCKET.get(),"Common Thresher Shark Bucket");
         this.add(BvfItems.NEGAPRION_ACUTIDENS_BUCKET.get(),"Sicklefin Lemon Shark Bucket");
         this.add(BvfItems.NEGAPRION_BREVIROSTRIS_BUCKET.get(),"Lemon Shark Bucket");
@@ -215,6 +234,7 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.CICHLA_PIQUITI_BUCKET.get(),"Saddle Cichlid Bucket");
         this.add(BvfItems.CICHLA_PINIMA_BUCKET.get(),"Paraguay Eartheater Bucket");
         this.add(BvfItems.CICHLA_OCELLARIS_BUCKET.get(),"Oscar Bucket");
+        this.add(BvfItems.LUTJANUS_SEBAE_BUCKET.get(),"Red Emperor Bucket");
         this.add(BvfItems.CHANNA_MICROPELTES_BUCKET.get(),"Channa micropeltes Bucket");
         this.add(BvfItems.CHANNA_ARGUS_BUCKET.get(),"Channa argus Bucket");
         this.add(BvfItems.ELOPICHTHYS_BAMBUSA_BUCKET.get(),"Richardson Bucket");
@@ -263,6 +283,10 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.NEMATISTIUS_PECTORALIS.get(),"NematistiusPectoralis");
         this.add(BvfItems.COOKED_NEMATISTIUS_PECTORALIS.get(),"Cooked NematistiusPectoralis");
         this.add(BvfItems.GALEOCERDO_CUVIER.get(),"Tiger Shark");
+        this.add(BvfItems.ISURUS_OXYRINCHUS.get(),"Shortfin Mako Shark");
+        this.add(BvfItems.HEPTRANCHIAS_PERLO.get(),"Sharpnose Sevengill Shark");
+        this.add(BvfItems.LATIMERIA_CHALUMNAE.get(),"West Indian Ocean Coelacanth");
+        this.add(BvfItems.LATIMERIA_MENADOENSIS.get(),"Indonesian Coelacanth");
         this.add(BvfItems.ALOPIAS_VULPINUS.get(),"Common Thresher Shark");
         this.add(BvfItems.COOKED_ALOPIAS_VULPINUS.get(),"Cooked Common Thresher Shark");
         this.add(BvfItems.NEGAPRION_ACUTIDENS.get(),"Sicklefin Lemon Shark");
@@ -296,6 +320,7 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.CICHLA_PIQUITI.get(),"Saddle Cichlid");
         this.add(BvfItems.CICHLA_PINIMA.get(),"Paraguay Eartheater");
         this.add(BvfItems.CICHLA_OCELLARIS.get(),"Oscar");
+        this.add(BvfItems.LUTJANUS_SEBAE.get(),"Red Emperor");
         this.add(BvfItems.CHANNA_MICROPELTES.get(),"Channa micropeltes");
         this.add(BvfItems.CHANNA_ARGUS.get(),"Channa argus");
         this.add(BvfItems.ELOPICHTHYS_BAMBUSA.get(),"Richardson");
@@ -343,6 +368,10 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.KAJIKIA_AUDAX_SPECIMEN.get(),"KajikiaAudax Specimen");
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_SPECIMEN.get(),"NematistiusPectoralis Specimen");
         this.add(BvfItems.GALEOCERDO_CUVIER_SPECIMEN.get(),"Tiger Shark Specimen");
+        this.add(BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get(),"Shortfin Mako Shark Specimen");
+        this.add(BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get(),"Sharpnose Sevengill Shark Specimen");
+        this.add(BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN.get(),"West Indian Ocean Coelacanth Specimen");
+        this.add(BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN.get(),"Indonesian Coelacanth Specimen");
         this.add(BvfItems.ALOPIAS_VULPINUS_SPECIMEN.get(),"Common Thresher Shark Specimen");
         this.add(BvfItems.NEGAPRION_ACUTIDENS_SPECIMEN.get(),"Sicklefin Lemon Shark Specimen");
         this.add(BvfItems.NEGAPRION_BREVIROSTRIS_SPECIMEN.get(),"Lemon Shark Specimen");
@@ -355,6 +384,7 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.CICHLA_PIQUITI_SPECIMEN.get(),"Saddle Cichlid Specimen");
         this.add(BvfItems.CICHLA_PINIMA_SPECIMEN.get(),"Paraguay Eartheater Specimen");
         this.add(BvfItems.CICHLA_OCELLARIS_SPECIMEN.get(),"Oscar Specimen");
+        this.add(BvfItems.LUTJANUS_SEBAE_SPECIMEN.get(),"Red Emperor Specimen");
         this.add(BvfItems.CHANNA_MICROPELTES_SPECIMEN.get(),"Channa micropeltes Specimen");
         this.add(BvfItems.CHANNA_ARGUS_SPECIMEN.get(),"Channa argus Specimen");
         this.add(BvfItems.ELOPICHTHYS_BAMBUSA_SPECIMEN.get(),"Richardson Specimen");

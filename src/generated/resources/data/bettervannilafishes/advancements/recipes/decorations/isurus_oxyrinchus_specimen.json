@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_isurus_oxyrinchus": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bettervannilafishes:isurus_oxyrinchus"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bettervannilafishes:isurus_oxyrinchus_specimen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_isurus_oxyrinchus",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bettervannilafishes:isurus_oxyrinchus_specimen"
+    ]
+  },
+  "sends_telemetry_event": false
+}

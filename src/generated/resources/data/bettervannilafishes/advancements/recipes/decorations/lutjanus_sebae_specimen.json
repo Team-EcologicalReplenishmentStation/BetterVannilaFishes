@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lutjanus_sebae": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bettervannilafishes:lutjanus_sebae"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bettervannilafishes:lutjanus_sebae_specimen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_lutjanus_sebae",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bettervannilafishes:lutjanus_sebae_specimen"
+    ]
+  },
+  "sends_telemetry_event": false
+}

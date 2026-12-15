@@ -338,4 +338,11 @@ public abstract class BvfAbstractFish extends AbstractFish implements GeoEntity{
         this.readAdditionalSaveData(pTag);
     }
 
+    @Override
+    public void onAboveBubbleCol(boolean downwards) {
+    }
+
+    @Override
+    public void onInsideBubbleColumn(boolean p_20322_) {
+    }
 }

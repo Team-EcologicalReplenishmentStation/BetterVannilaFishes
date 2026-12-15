@@ -31,6 +31,10 @@ public class BvfBiomeSpawnCostModifier implements BiomeModifier {
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.KAJIKIA_AUDAX.get(),0.8,0.35);
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.NEMATISTIUS_PECTORALIS.get(),0.8,0.35);
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.GALEOCERDO_CUVIER.get(),1.5,0.35);
+                builder.getMobSpawnSettings().addMobCharge(BvfEntities.ISURUS_OXYRINCHUS.get(),1.5,0.35);
+                if (biome.is(BiomeTags.IS_DEEP_OCEAN)) {
+                    builder.getMobSpawnSettings().addMobCharge(BvfEntities.HEPTRANCHIAS_PERLO.get(), 1.5, 0.35);
+                }
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.ALOPIAS_VULPINUS.get(),1.5,0.35);
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.NEGAPRION_ACUTIDENS.get(),1.2,0.4);
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.NEGAPRION_BREVIROSTRIS.get(),1.2,0.4);
@@ -108,7 +112,7 @@ public class BvfBiomeSpawnCostModifier implements BiomeModifier {
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.MEGALOPS_ATLANTICUS.get(),1.0,0.4);
             }
             if(biome.is(BiomeTags.IS_DEEP_OCEAN)){
-                builder.getMobSpawnSettings().addMobCharge(BvfEntities.DOSIDICUS_GIGAS.get(),1.0,0.45);
+                builder.getMobSpawnSettings().addMobCharge(BvfEntities.DOSIDICUS_GIGAS.get(),0.7,0.3);
             }
         }
     }

@@ -7,6 +7,7 @@ import cn.mlus.bettervannilafishes.entity.GeneralBodyControl;
 import cn.mlus.bettervannilafishes.entity.ai.BvfFollowOwnerGoal;
 import cn.mlus.bettervannilafishes.init.BvfItems;
 import cn.mlus.bettervannilafishes.init.BvfMobEffects;
+import cn.mlus.bettervannilafishes.util.BvfUtils;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.syncher.EntityDataAccessor;
@@ -55,6 +56,14 @@ import java.util.List;
 import java.util.function.Predicate;
 
 public class NautilusPompiliusEntity extends TamableAnimal implements GeoEntity, BvfEntity<NautilusPompiliusEntity>, Bucketable {
+    private static final RawAnimation IDLE = RawAnimation.begin().thenLoop("animation.idle");
+    private static final RawAnimation SWIMMING = RawAnimation.begin().thenLoop("animation.swimming");
+    private static final RawAnimation IDLE_FEEDING = RawAnimation.begin().thenLoop("animation.idle_feeding");
+    private static final RawAnimation SWIMMING_FEEDING = RawAnimation.begin().thenLoop("animation.swimming_feeding");
+    private static final RawAnimation FLOP = RawAnimation.begin().thenLoop("animation.flop");
+    private static final RawAnimation SHELTER = RawAnimation.begin().thenPlayAndHold("animation.shelter");
+    private static final RawAnimation SHELTER_OUT = RawAnimation.begin().thenPlay("animation.shelter_out");
+
     public NautilusPompiliusEntity(EntityType<? extends TamableAnimal> pEntityType, Level pLevel) {
         super(pEntityType, pLevel);
         animator = new BvfNautilusPompiliusAnimator(this);
@@ -198,40 +207,23 @@ public class NautilusPompiliusEntity extends TamableAnimal implements GeoEntity,
 
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllerRegistrar) {
-        AnimationController<NautilusPompiliusEntity> main = new AnimationController<>(this, "main", 10, state -> {
-            RawAnimation builder = RawAnimation.begin();
-            if(isInWater()){
-                if(getFeedingTick() > 0){
-                    if (state.isMoving()) {
-                        builder.thenLoop("animation.swimming_feeding");
-                    } else {
-                        builder.thenLoop("animation.idle_feeding");
-                    }
-                }else {
-                    if (state.isMoving()) {
-                        builder.thenLoop("animation.swimming");
-                    } else {
-                        builder.thenLoop("animation.idle");
-                    }
-                }
-            }else {
-                builder.thenLoop("animation.flop");
+        controllerRegistrar.add(new AnimationController<>(this, "main", 10, state -> {
+            if (getShelterTick() > 0) {
+                return state.setAndContinue(SHELTER);
             }
-
-            return state.setAndContinue(builder);
-        });
-
-        AnimationController<NautilusPompiliusEntity> control = new AnimationController<>(this, "control", 0, state -> {
-            RawAnimation builder = RawAnimation.begin();
-            if(getShelterTick() > 0){
-                builder.thenPlayAndHold("animation.shelter");
-            }else {
-                builder.thenPlay("animation.shelter_out");
+            if (state.isCurrentAnimation(SHELTER)
+                    || (state.isCurrentAnimation(SHELTER_OUT) && !state.getController().hasAnimationFinished())) {
+                return state.setAndContinue(SHELTER_OUT);
             }
-            return state.setAndContinue(builder);
-        });
-
-        controllerRegistrar.add(main,control);
+            if (!isInWater()) {
+                return state.setAndContinue(FLOP);
+            }
+            boolean moving = state.isMoving() || BvfUtils.isYMoving(this);
+            if (getFeedingTick() > 0) {
+                return state.setAndContinue(moving ? SWIMMING_FEEDING : IDLE_FEEDING);
+            }
+            return state.setAndContinue(moving ? SWIMMING : IDLE);
+        }));
     }
 
     public TemptGoal temptGoal;

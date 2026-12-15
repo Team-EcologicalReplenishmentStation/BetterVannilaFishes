@@ -1,5 +1,6 @@
 package cn.mlus.bettervannilafishes.entity.epinephelus.ai;
 
+import cn.mlus.bettervannilafishes.effect.BvfBleedingEffect;
 import cn.mlus.bettervannilafishes.entity.BvfWaterAnimal;
 import cn.mlus.bettervannilafishes.entity.galeocerdo.navigation.SharkNavigation;
 import cn.mlus.bettervannilafishes.util.TickHelper;
@@ -52,18 +53,23 @@ public class EpinephelusMeleeAttackGoal extends MeleeAttackGoal {
 
     @Override
     protected void checkAndPerformAttack(@NotNull LivingEntity pEnemy, double pDistToEnemySqr) {
-        double d0 = this.getAttackReachSqr(pEnemy);
-        if (pDistToEnemySqr <= d0 && this.getTicksUntilNextAttack() <= 0) {
-            this.resetAttackCooldown();
-            this.mob.triggerAnim("extra","attack");
-            TickHelper.tickLater(this.mob.level(),15, () ->{
-                if (pEnemy.isAlive() && this.mob.distanceToSqr(pEnemy) <= this.getAttackReachSqr(pEnemy) + 1.0D) {
-                    this.mob.swing(InteractionHand.MAIN_HAND);
-                    this.mob.doHurtTarget(pEnemy);
-                    this.ticksUntilNextPathRecalculation = 60 + this.mob.getRandom().nextInt(10);
-                    ((SharkNavigation)this.mob.getNavigation()).alterCreatePath(pEnemy,0,-1);
-                }
-            });
+        if (pDistToEnemySqr > this.getAttackReachSqr(pEnemy) || this.getTicksUntilNextAttack() > 0) {
+            return;
         }
+
+        this.resetAttackCooldown();
+        this.mob.triggerAnim("extra","attack");
+        TickHelper.tickLater(this.mob.level(),15, () ->{
+            if (pEnemy.isAlive() && this.mob.distanceToSqr(pEnemy) <= this.getAttackReachSqr(pEnemy) + 1.0D) {
+                this.mob.swing(InteractionHand.MAIN_HAND);
+                this.mob.doHurtTarget(pEnemy);
+                BvfBleedingEffect.giveBleedingEffect(pEnemy,1,4);
+                this.ticksUntilNextPathRecalculation = 60 + this.mob.getRandom().nextInt(10);
+                // Captured passengers may return the squid's navigation instead of their own.
+                if (this.mob.getNavigation() instanceof SharkNavigation navigation) {
+                    navigation.alterCreatePath(pEnemy, 0, -1);
+                }
+            }
+        });
     }
 }

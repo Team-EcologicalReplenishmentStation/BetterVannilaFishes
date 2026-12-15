@@ -1,5 +1,11 @@
 package cn.mlus.bettervannilafishes.init;
 
+import cn.mlus.bettervannilafishes.entity.lutjanus.LutjanusSebaeEntity;
+import cn.mlus.bettervannilafishes.entity.isurus.IsurusOxyrinchusEntity;
+import cn.mlus.bettervannilafishes.entity.heptranchias.HeptranchiasPerloEntity;
+import cn.mlus.bettervannilafishes.entity.latimeria.LatimeriaChalumnae;
+import cn.mlus.bettervannilafishes.entity.latimeria.LatimeriaMenadoensis;
+import cn.mlus.bettervannilafishes.entity.cheloniamydas.CheloniaMydas;
 import cn.mlus.bettervannilafishes.BetterVannilaFishes;
 import cn.mlus.bettervannilafishes.entity.betta.*;
 import cn.mlus.bettervannilafishes.entity.alopias.AlopiasVulpinusEntity;
@@ -371,4 +377,29 @@ public class BvfEntities {
     public static void register(IEventBus eventBus) {
         ENTITIES.register(eventBus);
     }
+
+    public static final RegistryObject<EntityType<CheloniaMydas>> CHELONIA_MYDAS = ENTITIES.register("chelonia_mydas",
+            () -> EntityType.Builder.of(CheloniaMydas::new, MobCategory.CREATURE)
+                    .sized(1.0F, 0.45F).clientTrackingRange(10)
+                    .build(BetterVannilaFishes.prefix("chelonia_mydas").toString()));
+    public static final RegistryObject<EntityType<IsurusOxyrinchusEntity>> ISURUS_OXYRINCHUS = ENTITIES.register("isurus_oxyrinchus",
+            () -> EntityType.Builder.of(IsurusOxyrinchusEntity::new, MobCategory.WATER_AMBIENT)
+                    .sized(2.5F,1.6F)
+                    .build(BetterVannilaFishes.prefix("isurus_oxyrinchus").toString()));
+    public static final RegistryObject<EntityType<HeptranchiasPerloEntity>> HEPTRANCHIAS_PERLO = ENTITIES.register("heptranchias_perlo",
+            () -> EntityType.Builder.of(HeptranchiasPerloEntity::new, MobCategory.WATER_AMBIENT)
+                    .sized(0.8F, 0.4F)
+                    .build(BetterVannilaFishes.prefix("heptranchias_perlo").toString()));
+    public static final RegistryObject<EntityType<LatimeriaChalumnae>> LATIMERIA_CHALUMNAE = ENTITIES.register("latimeria_chalumnae",
+            () -> EntityType.Builder.of(LatimeriaChalumnae::new, MobCategory.WATER_AMBIENT)
+                    .sized(1.2F, 0.8F)
+                    .build(BetterVannilaFishes.prefix("latimeria_chalumnae").toString()));
+    public static final RegistryObject<EntityType<LatimeriaMenadoensis>> LATIMERIA_MENADOENSIS = ENTITIES.register("latimeria_menadoensis",
+            () -> EntityType.Builder.of(LatimeriaMenadoensis::new, MobCategory.WATER_AMBIENT)
+                    .sized(1.2F, 0.8F)
+                    .build(BetterVannilaFishes.prefix("latimeria_menadoensis").toString()));
+    public static final RegistryObject<EntityType<LutjanusSebaeEntity>> LUTJANUS_SEBAE = ENTITIES.register("lutjanus_sebae",
+            () -> EntityType.Builder.of(LutjanusSebaeEntity::new, MobCategory.WATER_AMBIENT)
+                    .sized(0.8F, 0.7F)
+                    .build(BetterVannilaFishes.prefix("lutjanus_sebae").toString()));
 }

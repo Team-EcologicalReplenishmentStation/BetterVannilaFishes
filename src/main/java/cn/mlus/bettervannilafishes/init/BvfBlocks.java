@@ -155,4 +155,17 @@ public class BvfBlocks {
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
     }
+
+    public static final RegistryObject<Block> ISURUS_OXYRINCHUS_SPECIMEN = BLOCKS.register("isurus_oxyrinchus_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.ISURUS_OXYRINCHUS_SPECIMEN));
+    public static final RegistryObject<Block> HEPTRANCHIAS_PERLO_SPECIMEN = BLOCKS.register("heptranchias_perlo_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.HEPTRANCHIAS_PERLO_SPECIMEN));
+    public static final RegistryObject<Block> LATIMERIA_CHALUMNAE_SPECIMEN = BLOCKS.register("latimeria_chalumnae_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.LATIMERIA_CHALUMNAE_SPECIMEN));
+    public static final RegistryObject<Block> LATIMERIA_MENADOENSIS_SPECIMEN = BLOCKS.register("latimeria_menadoensis_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.LATIMERIA_MENADOENSIS_SPECIMEN));
+    public static final RegistryObject<Block> LUTJANUS_SEBAE_SPECIMEN = BLOCKS.register("lutjanus_sebae_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.LUTJANUS_SEBAE_SPECIMEN));
+    public static final RegistryObject<Block> CHELONIA_MYDAS_SPECIMEN = BLOCKS.register("chelonia_mydas_specimen",
+            () -> new SmallFishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.CHELONIA_MYDAS_SPECIMEN));
 }

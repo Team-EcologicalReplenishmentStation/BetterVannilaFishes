@@ -9,6 +9,7 @@ import cn.mlus.bettervannilafishes.entity.ai.goal.MoveTowardsFoodGoal;
 import cn.mlus.bettervannilafishes.entity.galeocerdo.ai.SharkMeleeAttackGoal;
 import cn.mlus.bettervannilafishes.entity.galeocerdo.navigation.SharkNavigation;
 import cn.mlus.bettervannilafishes.init.BvfItems;
+import cn.mlus.bettervannilafishes.init.BvfEntities;
 import cn.mlus.bettervannilafishes.init.BvfTagKeys;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.sounds.SoundEvent;
@@ -18,6 +19,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.SpawnGroupData;
@@ -81,6 +83,11 @@ public class MegalopsAtlanticusEntity extends BvfWaterAnimal implements BvfEntit
                         && target.getType() != this.getType()
                         && !target.getType().is(BvfTagKeys.PREDATOR)
                         && !target.getType().is(BvfTagKeys.TOP_PREDATOR)));
+    }
+
+    @Override
+    public boolean canAttack(@NotNull LivingEntity target) {
+        return target.getType() != BvfEntities.ELOPICHTHYS_BAMBUSA.get() && super.canAttack(target);
     }
 
     @Override

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chaetodon_unimaculatus": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bettervannilafishes:chaetodon_unimaculatus"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bettervannilafishes:tropical_fish_from_chaetodon_unimaculatus"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_chaetodon_unimaculatus",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bettervannilafishes:tropical_fish_from_chaetodon_unimaculatus"
+    ]
+  },
+  "sends_telemetry_event": false
+}

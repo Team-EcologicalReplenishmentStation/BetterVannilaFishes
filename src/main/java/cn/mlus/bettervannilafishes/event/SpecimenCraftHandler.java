@@ -2,6 +2,7 @@ package cn.mlus.bettervannilafishes.event;
 
 import cn.mlus.bettervannilafishes.BetterVannilaFishes;
 import cn.mlus.bettervannilafishes.block.FishSpecimen;
+import cn.mlus.bettervannilafishes.init.BvfItems;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.Container;
 import net.minecraft.world.entity.player.Player;
@@ -24,7 +25,7 @@ public class SpecimenCraftHandler {
         if (result.getItem() instanceof BlockItem item && item.getBlock() instanceof FishSpecimen) {
             for (int i = 0; i < inv.getContainerSize(); i++) {
                 ItemStack stack = inv.getItem(i);
-                if(!stack.is(ItemTags.FISHES))
+                if(!stack.is(ItemTags.FISHES) && !stack.is(BvfItems.CHELONIA_MYDAS.get()))
                     continue;
                 if (stack.hasTag() && stack.getTag().contains("Scale")) {
                     result.getOrCreateTag().put("Scale", stack.getTag().get("Scale"));

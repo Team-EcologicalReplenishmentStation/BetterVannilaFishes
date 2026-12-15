@@ -20,8 +20,11 @@ public class BvfEntityTypeTagProvider extends EntityTypeTagsProvider {
     @Override
     protected void addTags(HolderLookup.@NotNull Provider pProvider) {
         this.tag(BvfTagKeys.PREDATOR).add(BvfEntities.KAJIKIA_AUDAX.get()).add(BvfEntities.NEMATISTIUS_PECTORALIS.get()).add(BvfEntities.DOSIDICUS_GIGAS.get()).add(BvfEntities.CHANNA_MICROPELTES.get()).add(BvfEntities.CHANNA_ARGUS.get()).add(BvfEntities.ELOPICHTHYS_BAMBUSA.get()).add(BvfEntities.MEGALOPS_ATLANTICUS.get());
+        this.tag(BvfTagKeys.PREDATOR).add(BvfEntities.LATIMERIA_CHALUMNAE.get(), BvfEntities.LATIMERIA_MENADOENSIS.get());
         this.tag(BvfTagKeys.TOP_PREDATOR)
                 .add(BvfEntities.GALEOCERDO_CUVIER.get())
+                .add(BvfEntities.ISURUS_OXYRINCHUS.get())
+                .add(BvfEntities.HEPTRANCHIAS_PERLO.get())
                 .add(BvfEntities.EPINEPHELUS_LANCEOLATUS.get())
                 .add(BvfEntities.EPINEPHELUS_ITAJARA.get())
                 .add(BvfEntities.EPINEPHELUS_TUKULA.get())

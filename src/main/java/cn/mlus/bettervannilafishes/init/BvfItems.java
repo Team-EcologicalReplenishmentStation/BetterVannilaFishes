@@ -1406,4 +1406,101 @@ public class BvfItems {
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }
+
+    public static final RegistryObject<Item> ISURUS_OXYRINCHUS_BUCKET = ITEMS.register("isurus_oxyrinchus_bucket",
+            () -> new MobBucketItem(
+                    BvfEntities.ISURUS_OXYRINCHUS,
+                    () -> Fluids.WATER,
+                    () -> SoundEvents.BUCKET_EMPTY_FISH,
+                    new Item.Properties().stacksTo(1)
+            ));
+    public static final RegistryObject<Item> HEPTRANCHIAS_PERLO_BUCKET = ITEMS.register("heptranchias_perlo_bucket",
+            () -> new MobBucketItem(
+                    BvfEntities.HEPTRANCHIAS_PERLO,
+                    () -> Fluids.WATER,
+                    () -> SoundEvents.BUCKET_EMPTY_FISH,
+                    new Item.Properties().stacksTo(1)
+            ));
+    public static final RegistryObject<Item> LATIMERIA_CHALUMNAE_BUCKET = ITEMS.register("latimeria_chalumnae_bucket",
+            () -> new MobBucketItem(BvfEntities.LATIMERIA_CHALUMNAE, () -> Fluids.WATER, () -> SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> LATIMERIA_MENADOENSIS_BUCKET = ITEMS.register("latimeria_menadoensis_bucket",
+            () -> new MobBucketItem(BvfEntities.LATIMERIA_MENADOENSIS, () -> Fluids.WATER, () -> SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> LUTJANUS_SEBAE_BUCKET = ITEMS.register("lutjanus_sebae_bucket",
+            () -> new MobBucketItem(
+                    BvfEntities.LUTJANUS_SEBAE,
+                    () -> Fluids.WATER,
+                    () -> SoundEvents.BUCKET_EMPTY_FISH,
+                    new Item.Properties().stacksTo(1)
+            ));
+    public static final RegistryObject<Item> CHELONIA_MYDAS_BUCKET = ITEMS.register("chelonia_mydas_bucket",
+            () -> new MobBucketItem(BvfEntities.CHELONIA_MYDAS, () -> Fluids.WATER,
+                    () -> SoundEvents.BUCKET_EMPTY_FISH, new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> CHELONIA_MYDAS_SPAWN_EGG = ITEMS.register("chelonia_mydas_spawn_egg",
+            () -> new ForgeSpawnEggItem(
+                    BvfEntities.CHELONIA_MYDAS,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()));
+    public static final RegistryObject<Item> CHELONIA_MYDAS = ITEMS.register("chelonia_mydas",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder()
+                    .nutrition(3).saturationMod(0.3F).build())));
+    public static final RegistryObject<Item> ISURUS_OXYRINCHUS_SPAWN_EGG = ITEMS.register("isurus_oxyrinchus_spawn_egg",
+            () -> new ForgeSpawnEggItem(
+                    BvfEntities.ISURUS_OXYRINCHUS,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
+    public static final RegistryObject<Item> HEPTRANCHIAS_PERLO_SPAWN_EGG = ITEMS.register("heptranchias_perlo_spawn_egg",
+            () -> new ForgeSpawnEggItem(
+                    BvfEntities.HEPTRANCHIAS_PERLO,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
+    public static final RegistryObject<Item> LATIMERIA_CHALUMNAE_SPAWN_EGG = ITEMS.register("latimeria_chalumnae_spawn_egg",
+            () -> new ForgeSpawnEggItem(
+                    BvfEntities.LATIMERIA_CHALUMNAE,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()));
+    public static final RegistryObject<Item> LATIMERIA_MENADOENSIS_SPAWN_EGG = ITEMS.register("latimeria_menadoensis_spawn_egg",
+            () -> new ForgeSpawnEggItem(
+                    BvfEntities.LATIMERIA_MENADOENSIS,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()));
+    public static final RegistryObject<Item> LUTJANUS_SEBAE_SPAWN_EGG = ITEMS.register("lutjanus_sebae_spawn_egg",
+            () -> new ForgeSpawnEggItem(
+                    BvfEntities.LUTJANUS_SEBAE,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
+    public static final RegistryObject<Item> ISURUS_OXYRINCHUS = ITEMS.register("isurus_oxyrinchus",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationMod(0.4f)
+                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
+                    .build())));
+    public static final RegistryObject<Item> HEPTRANCHIAS_PERLO = ITEMS.register("heptranchias_perlo",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationMod(0.4f)
+                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
+                    .build())));
+    public static final RegistryObject<Item> LATIMERIA_CHALUMNAE = ITEMS.register("latimeria_chalumnae",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationMod(0.4f).build())));
+    public static final RegistryObject<Item> LATIMERIA_MENADOENSIS = ITEMS.register("latimeria_menadoensis",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationMod(0.4f).build())));
+    public static final RegistryObject<Item> LUTJANUS_SEBAE = ITEMS.register("lutjanus_sebae",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationMod(0.1f).build())));
+    public static final RegistryObject<Item> ISURUS_OXYRINCHUS_SPECIMEN = ITEMS.register("isurus_oxyrinchus_specimen",
+            () -> new BlockItem(BvfBlocks.ISURUS_OXYRINCHUS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> HEPTRANCHIAS_PERLO_SPECIMEN = ITEMS.register("heptranchias_perlo_specimen",
+            () -> new BlockItem(BvfBlocks.HEPTRANCHIAS_PERLO_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> LATIMERIA_CHALUMNAE_SPECIMEN = ITEMS.register("latimeria_chalumnae_specimen",
+            () -> new BlockItem(BvfBlocks.LATIMERIA_CHALUMNAE_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> LATIMERIA_MENADOENSIS_SPECIMEN = ITEMS.register("latimeria_menadoensis_specimen",
+            () -> new BlockItem(BvfBlocks.LATIMERIA_MENADOENSIS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> LUTJANUS_SEBAE_SPECIMEN = ITEMS.register("lutjanus_sebae_specimen",
+            () -> new BlockItem(BvfBlocks.LUTJANUS_SEBAE_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> CHELONIA_MYDAS_SPECIMEN = ITEMS.register("chelonia_mydas_specimen",
+            () -> new BlockItem(BvfBlocks.CHELONIA_MYDAS_SPECIMEN.get(), new Item.Properties().stacksTo(1)));
 }

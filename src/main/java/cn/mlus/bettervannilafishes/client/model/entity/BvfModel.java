@@ -30,5 +30,9 @@ public class BvfModel<T extends Mob & GeoAnimatable & BvfEntity<T>> extends GeoM
         super.setCustomAnimations(animatable, instanceId, animationState);
         animatable.getAnimator().setPartialTick(animationState.getPartialTick());
         animatable.getAnimator().animate(this, animationState);
+        // Allow GeckoLib to reset bones before the next frame adds custom offsets.
+        for (var bone : getAnimationProcessor().getRegisteredBones()) {
+            bone.resetStateChanges();
+        }
     }
 }

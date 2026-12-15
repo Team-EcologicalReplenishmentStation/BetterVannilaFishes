@@ -52,6 +52,8 @@ public class BvfBiomeModifier
         addSpawn(context, "pterois_radiata_warm_ocean", BvfTagKeys.WARM_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.PTEROIS_RADIATA.get(), 3, 1, 1));
         addSpawn(context, "dermochelys_coriacea_beach", BiomeTags.IS_BEACH, new MobSpawnSettings.SpawnerData(BvfEntities.DERMOCHELYS_CORIACEA.get(), 1, 1, 1));
         addSpawn(context, "dermochelys_coriacea_warm_ocean", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.DERMOCHELYS_CORIACEA.get(), 1, 1, 1));
+        addSpawn(context, "chelonia_mydas_beach", BiomeTags.IS_BEACH, new MobSpawnSettings.SpawnerData(BvfEntities.CHELONIA_MYDAS.get(), 1, 1, 1));
+        addSpawn(context, "chelonia_mydas_warm_ocean", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.CHELONIA_MYDAS.get(), 1, 1, 1));
         addSpawn(context, "takifugu_obscurus_river", Biomes.RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.TAKIFUGU_OBSCURUS.get(), 8, 3, 4));
         addSpawn(context, "nautilus_pompilius", BvfTagKeys.WARM_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.NAUTILUS_POMPILIUS.get(), 6, 1, 1));
         addSpawn(context, "comatulida", BiomeTags.IS_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.COMATULIDA.get(), 8, 2, 4));
@@ -61,6 +63,8 @@ public class BvfBiomeModifier
         addSpawn(context, "kajikia_audax", BvfTagKeys.WARM_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.KAJIKIA_AUDAX.get(), 5, 1, 2));
         addSpawn(context, "nematistius_pectoralis_warm_ocean", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.NEMATISTIUS_PECTORALIS.get(), 2, 1, 2));
         addSpawn(context, "galeocerdo_cuvier", BvfTagKeys.WARM_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.GALEOCERDO_CUVIER.get(), 1, 1, 1));
+        addSpawn(context, "isurus_oxyrinchus", BiomeTags.IS_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.ISURUS_OXYRINCHUS.get(), 1, 1, 1));
+        addSpawn(context, "heptranchias_perlo", BiomeTags.IS_DEEP_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.HEPTRANCHIAS_PERLO.get(), 1, 1, 1));
         addSpawn(context, "alopias_vulpinus_warm_ocean", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.ALOPIAS_VULPINUS.get(), 1, 1, 1));
         addSpawn(context, "negaprion_acutidens_mangrove_swamp", Biomes.MANGROVE_SWAMP, new MobSpawnSettings.SpawnerData(BvfEntities.NEGAPRION_ACUTIDENS.get(), 1, 1, 1));
         addSpawn(context, "negaprion_acutidens_warm_ocean", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.NEGAPRION_ACUTIDENS.get(), 1, 1, 1));
@@ -115,6 +119,7 @@ public class BvfBiomeModifier
         addSpawn(context, "cichla_piquiti", BiomeTags.IS_RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.CICHLA_PIQUITI.get(), 6, 1, 2));
         addSpawn(context, "cichla_pinima", BiomeTags.IS_RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.CICHLA_PINIMA.get(), 6, 1, 2));
         addSpawn(context, "cichla_ocellaris", BiomeTags.IS_RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.CICHLA_OCELLARIS.get(), 6, 1, 2));
+        addSpawn(context, "lutjanus_sebae", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.LUTJANUS_SEBAE.get(), 4, 2, 3));
         addSpawn(context, "channa_micropeltes_river", Biomes.RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.CHANNA_MICROPELTES.get(), 2, 1, 1));
         addSpawn(context, "channa_micropeltes_swamp", Biomes.SWAMP, new MobSpawnSettings.SpawnerData(BvfEntities.CHANNA_MICROPELTES.get(), 2, 1, 1));
         addSpawn(context, "channa_micropeltes_mangrove_swamp", Biomes.MANGROVE_SWAMP, new MobSpawnSettings.SpawnerData(BvfEntities.CHANNA_MICROPELTES.get(), 2, 1, 1));
@@ -122,7 +127,7 @@ public class BvfBiomeModifier
         addSpawn(context, "channa_argus_swamp", Biomes.SWAMP, new MobSpawnSettings.SpawnerData(BvfEntities.CHANNA_ARGUS.get(), 2, 1, 1));
         addSpawn(context, "channa_argus_mangrove_swamp", Biomes.MANGROVE_SWAMP, new MobSpawnSettings.SpawnerData(BvfEntities.CHANNA_ARGUS.get(), 2, 1, 1));
         addSpawn(context, "elopichthys_bambusa_river", Biomes.RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.ELOPICHTHYS_BAMBUSA.get(), 2, 1, 1));
-        addSpawn(context, "dosidicus_gigas", BvfTagKeys.DEEP_COLD_OR_FROZEN_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.DOSIDICUS_GIGAS.get(), 5, 1, 3));
+        addSpawn(context, "dosidicus_gigas", BvfTagKeys.DEEP_COLD_OR_FROZEN_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.DOSIDICUS_GIGAS.get(), 7, 1, 3));
         addSpawn(context, "huso_dauricus_river", Biomes.RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.HUSO_DAURICUS.get(), 1, 1, 1));
         addSpawn(context, "huso_dauricus_cold_ocean", Biomes.COLD_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.HUSO_DAURICUS.get(), 1, 1, 1));
         addSpawn(context, "katsuwonus_pelamis", BiomeTags.IS_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.KATSUWONUS_PELAMIS.get(), 3, 7, 8));
@@ -130,6 +135,9 @@ public class BvfBiomeModifier
         addSpawn(context, "ctenopharyngodon_idella", Biomes.RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.CTENOPHARYNGODON_IDELLA.get(), 12, 3, 5));
         addSpawn(context, "hypophthalmichthys_molitrix", Biomes.RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.HYPOPHTHALMICHTHYS_MOLITRIX.get(), 12, 3, 5));
         addSpawn(context, "hypophthalmichthys_nobilis", Biomes.RIVER, new MobSpawnSettings.SpawnerData(BvfEntities.HYPOPHTHALMICHTHYS_NOBILIS.get(), 12, 3, 5));
+        addSpawn(context, "latimeria_chalumnae", BvfTagKeys.DEEP_WARM_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.LATIMERIA_CHALUMNAE.get(), 1, 1, 1));
+        addSpawn(context, "latimeria_menadoensis", BvfTagKeys.DEEP_WARM_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.LATIMERIA_MENADOENSIS.get(), 1, 1, 1));
+
     }
 
     private static void addSpawn(BootstapContext<BiomeModifier> context, String name, TagKey<Biome> biomes, MobSpawnSettings.SpawnerData... spawns) {

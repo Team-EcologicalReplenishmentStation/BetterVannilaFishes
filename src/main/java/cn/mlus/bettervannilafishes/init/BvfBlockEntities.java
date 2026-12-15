@@ -154,4 +154,17 @@ public class BvfBlockEntities {
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);
     }
+
+    public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> ISURUS_OXYRINCHUS_SPECIMEN = BLOCK_ENTITIES.register("isurus_oxyrinchus_specimen",
+            () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.ISURUS_OXYRINCHUS_SPECIMEN.get()).build(null));
+    public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> HEPTRANCHIAS_PERLO_SPECIMEN = BLOCK_ENTITIES.register("heptranchias_perlo_specimen",
+            () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.HEPTRANCHIAS_PERLO_SPECIMEN.get()).build(null));
+    public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> LATIMERIA_CHALUMNAE_SPECIMEN = BLOCK_ENTITIES.register("latimeria_chalumnae_specimen",
+            () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.LATIMERIA_CHALUMNAE_SPECIMEN.get()).build(null));
+    public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> LATIMERIA_MENADOENSIS_SPECIMEN = BLOCK_ENTITIES.register("latimeria_menadoensis_specimen",
+            () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.LATIMERIA_MENADOENSIS_SPECIMEN.get()).build(null));
+    public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> LUTJANUS_SEBAE_SPECIMEN = BLOCK_ENTITIES.register("lutjanus_sebae_specimen",
+            () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.LUTJANUS_SEBAE_SPECIMEN.get()).build(null));
+    public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> CHELONIA_MYDAS_SPECIMEN = BLOCK_ENTITIES.register("chelonia_mydas_specimen",
+            () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.CHELONIA_MYDAS_SPECIMEN.get()).build(null));
 }

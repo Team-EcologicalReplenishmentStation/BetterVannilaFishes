@@ -10,27 +10,35 @@ import cn.mlus.bettervannilafishes.entity.channa.ChannaMicropeltes;
 import cn.mlus.bettervannilafishes.entity.chinesecarp.ChineseCarpEntity;
 import cn.mlus.bettervannilafishes.entity.elopichthys.ElopichthysBambusa;
 import cn.mlus.bettervannilafishes.entity.cichlid.BvfCichlidEntity;
+import cn.mlus.bettervannilafishes.entity.lutjanus.LutjanusSebaeEntity;
 import cn.mlus.bettervannilafishes.entity.clownfish.BvfClownfishEntity;
 import cn.mlus.bettervannilafishes.entity.epinephelus.BvfEpinephelusEntity;
 import cn.mlus.bettervannilafishes.entity.featherstar.ComatulidaEntity;
 import cn.mlus.bettervannilafishes.entity.galeocerdo.GaleocerdoCuvierEntity;
+import cn.mlus.bettervannilafishes.entity.isurus.IsurusOxyrinchusEntity;
+import cn.mlus.bettervannilafishes.entity.heptranchias.HeptranchiasPerloEntity;
 import cn.mlus.bettervannilafishes.entity.husodauricus.HusoDauricus;
 import cn.mlus.bettervannilafishes.entity.katsuwonus.KatsuwonusPelamisEntity;
 import cn.mlus.bettervannilafishes.entity.megalops.MegalopsAtlanticusEntity;
 import cn.mlus.bettervannilafishes.entity.negaprion.NegaprionAcutidensEntity;
 import cn.mlus.bettervannilafishes.entity.negaprion.NegaprionBrevirostrisEntity;
-import cn.mlus.bettervannilafishes.entity.nautilus.NautilusPompiliusEntity;
-import cn.mlus.bettervannilafishes.entity.lionfish.Lionfish;
 import cn.mlus.bettervannilafishes.entity.dermochelyscoriacea.DermochelysCoriacea;
+import cn.mlus.bettervannilafishes.entity.cheloniamydas.CheloniaMydas;
 import cn.mlus.bettervannilafishes.entity.pufferfish.BvfPufferfishEntity;
 import cn.mlus.bettervannilafishes.entity.nematistius.NematistiusPectoralisEntity;
 import cn.mlus.bettervannilafishes.entity.scallop.ScallopEntity;
 import cn.mlus.bettervannilafishes.entity.kajikiaaudax.KajikiaAudaxEntity;
+import cn.mlus.bettervannilafishes.entity.latimeria.LatimeriaEntity;
 import cn.mlus.bettervannilafishes.entity.squid.DosidicusGigasEntity;
 import cn.mlus.bettervannilafishes.entity.surgeonfish.BvfSurgeonfishEntity;
 import cn.mlus.bettervannilafishes.init.BvfEntities;
+import cn.mlus.bettervannilafishes.entity.lionfish.Lionfish;
+import cn.mlus.bettervannilafishes.entity.nautilus.NautilusPompiliusEntity;
+import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.core.BlockPos;
 import net.minecraft.tags.FluidTags;
+import net.minecraft.tags.BiomeTags;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
@@ -62,6 +70,7 @@ public class EntityAttributeHandler {
         event.put(BvfEntities.PTEROIS_LUNULATA.get(), Lionfish.createAttributes().build());
         event.put(BvfEntities.PTEROIS_RADIATA.get(), Lionfish.createAttributes().build());
         event.put(BvfEntities.DERMOCHELYS_CORIACEA.get(), DermochelysCoriacea.createAttributes().build());
+        event.put(BvfEntities.CHELONIA_MYDAS.get(), CheloniaMydas.createAttributes().build());
         event.put(BvfEntities.DIODON_HOLOCANTHUS.get(), BvfPufferfishEntity.createAttributes().build());
         event.put(BvfEntities.NAUTILUS_POMPILIUS.get(), NautilusPompiliusEntity.createAttributes().build());
         event.put(BvfEntities.COMATULIDA.get(), ComatulidaEntity.createAttributes().build());
@@ -71,12 +80,16 @@ public class EntityAttributeHandler {
         event.put(BvfEntities.KAJIKIA_AUDAX.get(), KajikiaAudaxEntity.createAttributes().build());
         event.put(BvfEntities.NEMATISTIUS_PECTORALIS.get(), NematistiusPectoralisEntity.createAttributes().build());
         event.put(BvfEntities.GALEOCERDO_CUVIER.get(), GaleocerdoCuvierEntity.createAttributes().build());
+        event.put(BvfEntities.ISURUS_OXYRINCHUS.get(), IsurusOxyrinchusEntity.createAttributes().build());
+        event.put(BvfEntities.HEPTRANCHIAS_PERLO.get(), HeptranchiasPerloEntity.createAttributes().build());
         event.put(BvfEntities.ALOPIAS_VULPINUS.get(), AlopiasVulpinusEntity.createAttributes().build());
         event.put(BvfEntities.NEGAPRION_ACUTIDENS.get(), NegaprionAcutidensEntity.createAttributes().build());
         event.put(BvfEntities.NEGAPRION_BREVIROSTRIS.get(), NegaprionBrevirostrisEntity.createAttributes().build());
         event.put(BvfEntities.EPINEPHELUS_LANCEOLATUS.get(), BvfEpinephelusEntity.createAttributes().build());
         event.put(BvfEntities.EPINEPHELUS_ITAJARA.get(), BvfEpinephelusEntity.createAttributes().build());
         event.put(BvfEntities.EPINEPHELUS_TUKULA.get(), BvfEpinephelusEntity.createAttributes().build());
+        event.put(BvfEntities.LATIMERIA_CHALUMNAE.get(), LatimeriaEntity.createAttributes().build());
+        event.put(BvfEntities.LATIMERIA_MENADOENSIS.get(), LatimeriaEntity.createAttributes().build());
         event.put(BvfEntities.ACANTHURUS_ACHILLES.get(), BvfSurgeonfishEntity.createAttributes().build());
         event.put(BvfEntities.ACANTHURUS_LEUCOSTERNON.get(), BvfSurgeonfishEntity.createAttributes().build());
         event.put(BvfEntities.PARACANTHURUS_HEPATUS.get(), BvfSurgeonfishEntity.createAttributes().build());
@@ -95,6 +108,7 @@ public class EntityAttributeHandler {
         event.put(BvfEntities.CICHLA_PIQUITI.get(), BvfCichlidEntity.createAttributes().build());
         event.put(BvfEntities.CICHLA_PINIMA.get(), BvfCichlidEntity.createAttributes().build());
         event.put(BvfEntities.CICHLA_OCELLARIS.get(), BvfCichlidEntity.createAttributes().build());
+        event.put(BvfEntities.LUTJANUS_SEBAE.get(), LutjanusSebaeEntity.createAttributes().build());
         event.put(BvfEntities.CHANNA_MICROPELTES.get(), ChannaMicropeltes.createAttributes().build());
         event.put(BvfEntities.CHANNA_ARGUS.get(), ChannaArgus.createAttributes().build());
         event.put(BvfEntities.ELOPICHTHYS_BAMBUSA.get(), ElopichthysBambusa.createAttributes().build());
@@ -207,6 +221,13 @@ public class EntityAttributeHandler {
         event.register(BvfEntities.CTENOPHARYNGODON_IDELLA.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkCustomWaterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(BvfEntities.HYPOPHTHALMICHTHYS_MOLITRIX.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkCustomWaterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(BvfEntities.HYPOPHTHALMICHTHYS_NOBILIS.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkCustomWaterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(BvfEntities.ISURUS_OXYRINCHUS.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkPufferSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(BvfEntities.HEPTRANCHIAS_PERLO.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkHeptranchiasPerloSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(BvfEntities.LATIMERIA_CHALUMNAE.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkLatimeriaSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(BvfEntities.LATIMERIA_MENADOENSIS.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkLatimeriaSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(BvfEntities.LUTJANUS_SEBAE.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkLutjanusSebaeSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(BvfEntities.CHELONIA_MYDAS.get(), SpawnPlacements.Type.NO_RESTRICTIONS, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES,
+                EntityAttributeHandler::checkCheloniaMydasSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
     }
 
     public static boolean checkCodSpawnRules(
@@ -216,6 +237,29 @@ public class EntityAttributeHandler {
             BlockPos pos,
             RandomSource random) {
         return WaterAnimal.checkSurfaceWaterAnimalSpawnRules(type, level, spawnType, pos, random);
+    }
+
+    public static boolean checkHeptranchiasPerloSpawnRules(
+            EntityType<? extends Mob> type,
+            LevelAccessor level,
+            MobSpawnType spawnType,
+            BlockPos pos,
+            RandomSource random) {
+        return level.getBiome(pos).is(BiomeTags.IS_DEEP_OCEAN)
+                && checkSurfaceWaterAnimalSpawnRules(level, pos);
+    }
+
+    public static boolean checkLatimeriaSpawnRules(
+            EntityType<? extends Mob> type,
+            LevelAccessor level,
+            MobSpawnType spawnType,
+            BlockPos pos,
+            RandomSource random) {
+        return level.getBiome(pos).is(BiomeTags.IS_DEEP_OCEAN)
+                && pos.getY() < level.getSeaLevel() - 10
+                && level.getFluidState(pos).is(FluidTags.WATER)
+                && level.getFluidState(pos.below()).is(FluidTags.WATER)
+                && level.getFluidState(pos.above()).is(FluidTags.WATER);
     }
 
     public static boolean checkPufferSpawnRules(
@@ -239,16 +283,24 @@ public class EntityAttributeHandler {
         return Animal.checkAnimalSpawnRules(type, level, spawnType, pos, random);
     }
 
-    public static boolean checkDeepWarmOceanSpawnRules(
-            EntityType<? extends Mob> type,
+    private static boolean checkCheloniaMydasSpawnRules(
+            EntityType<? extends Animal> type,
             LevelAccessor level,
             MobSpawnType spawnType,
             BlockPos pos,
             RandomSource random) {
-        return checkDeepWaterAnimalSpawnRules(level,pos);
+        var biome = level.getBiome(pos);
+        if (biome.is(Biomes.WARM_OCEAN)) {
+            return level.getFluidState(pos).is(FluidTags.WATER) && checkSurfaceWaterAnimalSpawnRules(level, pos);
+        }
+        return biome.is(BiomeTags.IS_BEACH)
+                && pos.getY() < level.getSeaLevel() + 4
+                && level.getFluidState(pos).isEmpty()
+                && level.getBlockState(pos.below()).is(BlockTags.SAND)
+                && level.getRawBrightness(pos, 0) > 8;
     }
 
-    public static boolean checkBettaSpawnRules(
+    public static boolean checkLutjanusSebaeSpawnRules(
             EntityType<? extends WaterAnimal> type,
             LevelAccessor level,
             MobSpawnType spawnType,
@@ -328,5 +380,21 @@ public class EntityAttributeHandler {
         } else {
             return rolls <= 0 || random.nextInt(rolls) == 0;
         }
+    }
+    public static boolean checkDeepWarmOceanSpawnRules(
+            EntityType<? extends Mob> type,
+            LevelAccessor level,
+            MobSpawnType spawnType,
+            BlockPos pos,
+            RandomSource random) {
+        return checkDeepWaterAnimalSpawnRules(level,pos);
+    }
+    public static boolean checkBettaSpawnRules(
+            EntityType<? extends WaterAnimal> type,
+            LevelAccessor level,
+            MobSpawnType spawnType,
+            BlockPos pos,
+            RandomSource random) {
+        return rollSpawn(5, random, spawnType) && checkSurfaceWaterAnimalSpawnRules(level, pos);
     }
 }
