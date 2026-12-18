@@ -64,6 +64,8 @@ public class BvfBiomeModifier
         addSpawn(context, "nematistius_pectoralis_warm_ocean", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.NEMATISTIUS_PECTORALIS.get(), 2, 1, 2));
         addSpawn(context, "galeocerdo_cuvier", BvfTagKeys.WARM_OCEANS, new MobSpawnSettings.SpawnerData(BvfEntities.GALEOCERDO_CUVIER.get(), 1, 1, 1));
         addSpawn(context, "isurus_oxyrinchus", BiomeTags.IS_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.ISURUS_OXYRINCHUS.get(), 1, 1, 1));
+        addSpawn(context, "sphyrna_mokarran", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.SPHYRNA_MOKARRAN.get(), 1, 1, 1));
+        addSpawn(context, "sphyrna_lewini", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.SPHYRNA_LEWINI.get(), 1, 1, 1));
         addSpawn(context, "heptranchias_perlo", BiomeTags.IS_DEEP_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.HEPTRANCHIAS_PERLO.get(), 1, 1, 1));
         addSpawn(context, "alopias_vulpinus_warm_ocean", Biomes.WARM_OCEAN, new MobSpawnSettings.SpawnerData(BvfEntities.ALOPIAS_VULPINUS.get(), 1, 1, 1));
         addSpawn(context, "negaprion_acutidens_mangrove_swamp", Biomes.MANGROVE_SWAMP, new MobSpawnSettings.SpawnerData(BvfEntities.NEGAPRION_ACUTIDENS.get(), 1, 1, 1));

@@ -55,8 +55,9 @@ public abstract class LatimeriaEntity extends BvfEpinephelusEntity {
                 this.mob.yBodyRot = this.mob.getYRot();
                 this.mob.yHeadRot = this.mob.getYRot();
                 // Apply movement speed once; unit inputs avoid squaring the slow swim speed.
+                double swimFactor = this.mob.isAggressive() || this.mob.isSprinting() ? 0.05D : 0.04D;
                 this.mob.setSpeed((float)(this.speedModifier
-                        * this.mob.getAttributeValue(Attributes.MOVEMENT_SPEED) * 0.05D));
+                        * this.mob.getAttributeValue(Attributes.MOVEMENT_SPEED) * swimFactor));
                 this.mob.setZza(Mth.cos(this.mob.getXRot() * Mth.DEG_TO_RAD));
                 this.mob.setYya(-Mth.sin(this.mob.getXRot() * Mth.DEG_TO_RAD));
             }

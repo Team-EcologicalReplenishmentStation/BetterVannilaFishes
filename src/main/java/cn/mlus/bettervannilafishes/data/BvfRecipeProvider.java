@@ -306,6 +306,8 @@ public class BvfRecipeProvider extends RecipeProvider {
                 .requires(Items.HONEYCOMB)
                 .unlockedBy(getHasName(BvfItems.ISURUS_OXYRINCHUS.get()), has(BvfItems.ISURUS_OXYRINCHUS.get()))
                 .save(pWriter, BetterVannilaFishes.prefix("isurus_oxyrinchus_specimen"));
+        addSpecimenRecipe(pWriter, BvfItems.SPHYRNA_MOKARRAN, BvfItems.SPHYRNA_MOKARRAN_SPECIMEN, "sphyrna_mokarran_specimen");
+        addSpecimenRecipe(pWriter, BvfItems.SPHYRNA_LEWINI, BvfItems.SPHYRNA_LEWINI_SPECIMEN, "sphyrna_lewini_specimen");
 
         ShapelessRecipeBuilder.shapeless(RecipeCategory.DECORATIONS, BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get(),1)
                 .requires(BvfItems.HEPTRANCHIAS_PERLO.get())

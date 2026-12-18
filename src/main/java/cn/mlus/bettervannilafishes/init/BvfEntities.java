@@ -2,6 +2,7 @@ package cn.mlus.bettervannilafishes.init;
 
 import cn.mlus.bettervannilafishes.entity.lutjanus.LutjanusSebaeEntity;
 import cn.mlus.bettervannilafishes.entity.isurus.IsurusOxyrinchusEntity;
+import cn.mlus.bettervannilafishes.entity.sphyrna.SphyrnaEntity;
 import cn.mlus.bettervannilafishes.entity.heptranchias.HeptranchiasPerloEntity;
 import cn.mlus.bettervannilafishes.entity.latimeria.LatimeriaChalumnae;
 import cn.mlus.bettervannilafishes.entity.latimeria.LatimeriaMenadoensis;
@@ -386,6 +387,14 @@ public class BvfEntities {
             () -> EntityType.Builder.of(IsurusOxyrinchusEntity::new, MobCategory.WATER_AMBIENT)
                     .sized(2.5F,1.6F)
                     .build(BetterVannilaFishes.prefix("isurus_oxyrinchus").toString()));
+    public static final RegistryObject<EntityType<SphyrnaEntity>> SPHYRNA_MOKARRAN = ENTITIES.register("sphyrna_mokarran",
+            () -> EntityType.Builder.of(SphyrnaEntity::new, MobCategory.WATER_AMBIENT)
+                    .sized(2.5F,1.6F)
+                    .build(BetterVannilaFishes.prefix("sphyrna_mokarran").toString()));
+    public static final RegistryObject<EntityType<SphyrnaEntity>> SPHYRNA_LEWINI = ENTITIES.register("sphyrna_lewini",
+            () -> EntityType.Builder.of(SphyrnaEntity::new, MobCategory.WATER_AMBIENT)
+                    .sized(1.7F, 1.1F)
+                    .build(BetterVannilaFishes.prefix("sphyrna_lewini").toString()));
     public static final RegistryObject<EntityType<HeptranchiasPerloEntity>> HEPTRANCHIAS_PERLO = ENTITIES.register("heptranchias_perlo",
             () -> EntityType.Builder.of(HeptranchiasPerloEntity::new, MobCategory.WATER_AMBIENT)
                     .sized(0.8F, 0.4F)

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sphyrna_mokarran": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bettervannilafishes:sphyrna_mokarran"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bettervannilafishes:sphyrna_mokarran_specimen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_sphyrna_mokarran",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bettervannilafishes:sphyrna_mokarran_specimen"
+    ]
+  },
+  "sends_telemetry_event": false
+}

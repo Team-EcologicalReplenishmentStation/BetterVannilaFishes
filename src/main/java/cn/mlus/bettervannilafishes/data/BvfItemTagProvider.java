@@ -38,6 +38,8 @@ public class BvfItemTagProvider extends ItemTagsProvider{
                 .add(BvfItems.NEMATISTIUS_PECTORALIS.get())
                 .add(BvfItems.GALEOCERDO_CUVIER.get())
                 .add(BvfItems.ISURUS_OXYRINCHUS.get())
+                .add(BvfItems.SPHYRNA_MOKARRAN.get())
+                .add(BvfItems.SPHYRNA_LEWINI.get())
                 .add(BvfItems.HEPTRANCHIAS_PERLO.get())
                 .add(BvfItems.LATIMERIA_CHALUMNAE.get())
                 .add(BvfItems.LATIMERIA_MENADOENSIS.get())

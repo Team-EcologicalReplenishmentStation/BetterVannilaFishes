@@ -35,6 +35,8 @@ public class BvfCreativeTab {
                output.accept(BvfItems.NEMATISTIUS_PECTORALIS_SPAWN_EGG.get());
                output.accept(BvfItems.GALEOCERDO_CUVIER_SPAWN_EGG.get());
                output.accept(BvfItems.ISURUS_OXYRINCHUS_SPAWN_EGG.get());
+               output.accept(BvfItems.SPHYRNA_MOKARRAN_SPAWN_EGG.get());
+               output.accept(BvfItems.SPHYRNA_LEWINI_SPAWN_EGG.get());
                output.accept(BvfItems.HEPTRANCHIAS_PERLO_SPAWN_EGG.get());
                output.accept(BvfItems.LATIMERIA_CHALUMNAE_SPAWN_EGG.get());
                output.accept(BvfItems.LATIMERIA_MENADOENSIS_SPAWN_EGG.get());
@@ -116,6 +118,8 @@ public class BvfCreativeTab {
                output.accept(BvfItems.NEMATISTIUS_PECTORALIS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.GALEOCERDO_CUVIER_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.ISURUS_OXYRINCHUS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.SPHYRNA_MOKARRAN_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
+               output.accept(BvfItems.SPHYRNA_LEWINI_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.HEPTRANCHIAS_PERLO_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.LATIMERIA_CHALUMNAE_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
                output.accept(BvfItems.LATIMERIA_MENADOENSIS_BUCKET.get().getDefaultInstance(), CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS);
@@ -200,6 +204,8 @@ public class BvfCreativeTab {
                output.accept(BvfItems.COOKED_NEMATISTIUS_PECTORALIS.get());
                output.accept(BvfItems.GALEOCERDO_CUVIER.get());
                output.accept(BvfItems.ISURUS_OXYRINCHUS.get());
+               output.accept(BvfItems.SPHYRNA_MOKARRAN.get());
+               output.accept(BvfItems.SPHYRNA_LEWINI.get());
                output.accept(BvfItems.HEPTRANCHIAS_PERLO.get());
                output.accept(BvfItems.ALOPIAS_VULPINUS.get());
                output.accept(BvfItems.COOKED_ALOPIAS_VULPINUS.get());
@@ -288,6 +294,8 @@ public class BvfCreativeTab {
                output.accept(BvfItems.NEMATISTIUS_PECTORALIS_SPECIMEN.get());
                output.accept(BvfItems.GALEOCERDO_CUVIER_SPECIMEN.get());
                output.accept(BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get());
+               output.accept(BvfItems.SPHYRNA_MOKARRAN_SPECIMEN.get());
+               output.accept(BvfItems.SPHYRNA_LEWINI_SPECIMEN.get());
                output.accept(BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get());
                output.accept(BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN.get());
                output.accept(BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN.get());

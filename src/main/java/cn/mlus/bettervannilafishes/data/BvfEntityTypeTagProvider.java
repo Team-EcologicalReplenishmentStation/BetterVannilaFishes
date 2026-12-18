@@ -24,6 +24,8 @@ public class BvfEntityTypeTagProvider extends EntityTypeTagsProvider {
         this.tag(BvfTagKeys.TOP_PREDATOR)
                 .add(BvfEntities.GALEOCERDO_CUVIER.get())
                 .add(BvfEntities.ISURUS_OXYRINCHUS.get())
+                .add(BvfEntities.SPHYRNA_MOKARRAN.get())
+                .add(BvfEntities.SPHYRNA_LEWINI.get())
                 .add(BvfEntities.HEPTRANCHIAS_PERLO.get())
                 .add(BvfEntities.EPINEPHELUS_LANCEOLATUS.get())
                 .add(BvfEntities.EPINEPHELUS_ITAJARA.get())

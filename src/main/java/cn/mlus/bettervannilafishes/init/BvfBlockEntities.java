@@ -157,6 +157,10 @@ public class BvfBlockEntities {
 
     public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> ISURUS_OXYRINCHUS_SPECIMEN = BLOCK_ENTITIES.register("isurus_oxyrinchus_specimen",
             () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.ISURUS_OXYRINCHUS_SPECIMEN.get()).build(null));
+    public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> SPHYRNA_MOKARRAN_SPECIMEN = BLOCK_ENTITIES.register("sphyrna_mokarran_specimen",
+            () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.SPHYRNA_MOKARRAN_SPECIMEN.get()).build(null));
+    public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> SPHYRNA_LEWINI_SPECIMEN = BLOCK_ENTITIES.register("sphyrna_lewini_specimen",
+            () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.SPHYRNA_LEWINI_SPECIMEN.get()).build(null));
     public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> HEPTRANCHIAS_PERLO_SPECIMEN = BLOCK_ENTITIES.register("heptranchias_perlo_specimen",
             () -> BlockEntityType.Builder.of(FishSpecimenBlockEntity::new, BvfBlocks.HEPTRANCHIAS_PERLO_SPECIMEN.get()).build(null));
     public static final RegistryObject<BlockEntityType<FishSpecimenBlockEntity>> LATIMERIA_CHALUMNAE_SPECIMEN = BLOCK_ENTITIES.register("latimeria_chalumnae_specimen",

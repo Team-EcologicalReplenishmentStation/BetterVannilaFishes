@@ -192,7 +192,7 @@ public class DermochelysCoriacea extends Animal implements BvfEntity<Dermochelys
         return frame >= 0 && frame <= 15;
     }
 
-    private void setEscaping(boolean escaping) {
+    protected void setEscaping(boolean escaping) {
         if (!escaping && !this.isInWater()) this.getNavigation().stop();
         this.escaping = escaping;
         this.updateEscapingSprint();

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sphyrna_lewini": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bettervannilafishes:sphyrna_lewini"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "bettervannilafishes:sphyrna_lewini_specimen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_sphyrna_lewini",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "bettervannilafishes:sphyrna_lewini_specimen"
+    ]
+  },
+  "sends_telemetry_event": false
+}

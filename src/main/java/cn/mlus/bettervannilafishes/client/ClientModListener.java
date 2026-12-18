@@ -14,6 +14,7 @@ import cn.mlus.bettervannilafishes.client.model.block.NegaprionBrevirostrisSpeci
 import cn.mlus.bettervannilafishes.client.model.block.SmallFishSpecimenModel;
 import cn.mlus.bettervannilafishes.client.model.block.TigerSharkSpecimenModel;
 import cn.mlus.bettervannilafishes.client.model.block.IsurusOxyrinchusSpecimenModel;
+import cn.mlus.bettervannilafishes.client.model.block.SphyrnaSpecimenModel;
 import cn.mlus.bettervannilafishes.client.model.entity.*;
 import cn.mlus.bettervannilafishes.client.render.entity.BvfRenderer;
 import cn.mlus.bettervannilafishes.client.render.entity.BvfSpecimenRenderer;
@@ -51,6 +52,8 @@ public final class ClientModListener {
 		event.registerEntityRenderer(BvfEntities.NEMATISTIUS_PECTORALIS.get(), BvfRenderer::new);
 		event.registerEntityRenderer(BvfEntities.GALEOCERDO_CUVIER.get(), context -> new BvfRenderer<>(context, new GaleocerdoCuvierModel()));
 		event.registerEntityRenderer(BvfEntities.ISURUS_OXYRINCHUS.get(), BvfRenderer::new);
+		event.registerEntityRenderer(BvfEntities.SPHYRNA_MOKARRAN.get(), context -> new BvfRenderer<>(context, new SphyrnaModel()));
+		event.registerEntityRenderer(BvfEntities.SPHYRNA_LEWINI.get(), context -> new BvfRenderer<>(context, new SphyrnaModel()));
 		event.registerEntityRenderer(BvfEntities.HEPTRANCHIAS_PERLO.get(), BvfRenderer::new);
 		event.registerEntityRenderer(BvfEntities.LATIMERIA_CHALUMNAE.get(), BvfRenderer::new);
 		event.registerEntityRenderer(BvfEntities.LATIMERIA_MENADOENSIS.get(), BvfRenderer::new);
@@ -121,6 +124,8 @@ public final class ClientModListener {
 		event.registerBlockEntityRenderer(BvfBlockEntities.NEMATISTIUS_PECTORALIS_SPECIMEN.get(), (context) -> new BvfSpecimenRenderer());
 		event.registerBlockEntityRenderer(BvfBlockEntities.GALEOCERDO_CUVIER_SPECIMEN.get(), (context) -> new BvfSpecimenRenderer(new TigerSharkSpecimenModel()));
 		event.registerBlockEntityRenderer(BvfBlockEntities.ISURUS_OXYRINCHUS_SPECIMEN.get(), (context) -> new BvfSpecimenRenderer(new IsurusOxyrinchusSpecimenModel()));
+		event.registerBlockEntityRenderer(BvfBlockEntities.SPHYRNA_MOKARRAN_SPECIMEN.get(), (context) -> new BvfSpecimenRenderer(new SphyrnaSpecimenModel()));
+		event.registerBlockEntityRenderer(BvfBlockEntities.SPHYRNA_LEWINI_SPECIMEN.get(), (context) -> new BvfSpecimenRenderer(new SphyrnaSpecimenModel()));
 		event.registerBlockEntityRenderer(BvfBlockEntities.HEPTRANCHIAS_PERLO_SPECIMEN.get(), (context) -> new BvfSpecimenRenderer());
 		event.registerBlockEntityRenderer(BvfBlockEntities.ALOPIAS_VULPINUS_SPECIMEN.get(), (context) -> new BvfSpecimenRenderer(new AlopiasVulpinusSpecimenModel()));
 		event.registerBlockEntityRenderer(BvfBlockEntities.NEGAPRION_ACUTIDENS_SPECIMEN.get(), (context) -> new BvfSpecimenRenderer(new NegaprionAcutidensSpecimenModel()));

@@ -37,6 +37,8 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.NEMATISTIUS_PECTORALIS_SPAWN_EGG.get());
         this.simpleItem(BvfItems.GALEOCERDO_CUVIER_SPAWN_EGG.get());
         this.simpleItem(BvfItems.ISURUS_OXYRINCHUS_SPAWN_EGG.get());
+        this.simpleItem(BvfItems.SPHYRNA_MOKARRAN_SPAWN_EGG.get());
+        this.simpleItem(BvfItems.SPHYRNA_LEWINI_SPAWN_EGG.get());
         this.simpleItem(BvfItems.HEPTRANCHIAS_PERLO_SPAWN_EGG.get());
         this.simpleItem(BvfItems.LATIMERIA_CHALUMNAE_SPAWN_EGG.get());
         this.simpleItem(BvfItems.LATIMERIA_MENADOENSIS_SPAWN_EGG.get());
@@ -117,6 +119,8 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.NEMATISTIUS_PECTORALIS_BUCKET.get());
         this.simpleItem(BvfItems.GALEOCERDO_CUVIER_BUCKET.get());
         this.simpleItem(BvfItems.ISURUS_OXYRINCHUS_BUCKET.get());
+        this.simpleItem(BvfItems.SPHYRNA_MOKARRAN_BUCKET.get());
+        this.simpleItem(BvfItems.SPHYRNA_LEWINI_BUCKET.get());
         this.simpleItem(BvfItems.HEPTRANCHIAS_PERLO_BUCKET.get());
         this.simpleItem(BvfItems.LATIMERIA_CHALUMNAE_BUCKET.get());
         this.simpleItem(BvfItems.LATIMERIA_MENADOENSIS_BUCKET.get());
@@ -196,6 +200,8 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.COOKED_NEMATISTIUS_PECTORALIS.get());
         this.simpleItem(BvfItems.GALEOCERDO_CUVIER.get());
         this.simpleItem(BvfItems.ISURUS_OXYRINCHUS.get());
+        this.simpleItem(BvfItems.SPHYRNA_MOKARRAN.get());
+        this.simpleItem(BvfItems.SPHYRNA_LEWINI.get());
         this.simpleItem(BvfItems.HEPTRANCHIAS_PERLO.get());
         this.simpleItem(BvfItems.LATIMERIA_CHALUMNAE.get());
         this.simpleItem(BvfItems.LATIMERIA_MENADOENSIS.get());
@@ -282,6 +288,8 @@ public class BvfItemModelProvider extends ItemModelProvider {
         this.simpleItem(BvfItems.NEMATISTIUS_PECTORALIS_SPECIMEN.get());
         this.simpleItem(BvfItems.GALEOCERDO_CUVIER_SPECIMEN.get());
         this.simpleItem(BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get());
+        this.simpleItem(BvfItems.SPHYRNA_MOKARRAN_SPECIMEN.get());
+        this.simpleItem(BvfItems.SPHYRNA_LEWINI_SPECIMEN.get());
         this.simpleItem(BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get());
         this.simpleItem(BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN.get());
         this.simpleItem(BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN.get());

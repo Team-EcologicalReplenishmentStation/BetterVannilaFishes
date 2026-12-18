@@ -16,6 +16,7 @@ import cn.mlus.bettervannilafishes.entity.epinephelus.BvfEpinephelusEntity;
 import cn.mlus.bettervannilafishes.entity.featherstar.ComatulidaEntity;
 import cn.mlus.bettervannilafishes.entity.galeocerdo.GaleocerdoCuvierEntity;
 import cn.mlus.bettervannilafishes.entity.isurus.IsurusOxyrinchusEntity;
+import cn.mlus.bettervannilafishes.entity.sphyrna.SphyrnaEntity;
 import cn.mlus.bettervannilafishes.entity.heptranchias.HeptranchiasPerloEntity;
 import cn.mlus.bettervannilafishes.entity.husodauricus.HusoDauricus;
 import cn.mlus.bettervannilafishes.entity.katsuwonus.KatsuwonusPelamisEntity;
@@ -81,6 +82,8 @@ public class EntityAttributeHandler {
         event.put(BvfEntities.NEMATISTIUS_PECTORALIS.get(), NematistiusPectoralisEntity.createAttributes().build());
         event.put(BvfEntities.GALEOCERDO_CUVIER.get(), GaleocerdoCuvierEntity.createAttributes().build());
         event.put(BvfEntities.ISURUS_OXYRINCHUS.get(), IsurusOxyrinchusEntity.createAttributes().build());
+        event.put(BvfEntities.SPHYRNA_MOKARRAN.get(), SphyrnaEntity.createAttributes(0.96).build());
+        event.put(BvfEntities.SPHYRNA_LEWINI.get(), SphyrnaEntity.createAttributes(0.96 * 0.85).build());
         event.put(BvfEntities.HEPTRANCHIAS_PERLO.get(), HeptranchiasPerloEntity.createAttributes().build());
         event.put(BvfEntities.ALOPIAS_VULPINUS.get(), AlopiasVulpinusEntity.createAttributes().build());
         event.put(BvfEntities.NEGAPRION_ACUTIDENS.get(), NegaprionAcutidensEntity.createAttributes().build());
@@ -222,6 +225,8 @@ public class EntityAttributeHandler {
         event.register(BvfEntities.HYPOPHTHALMICHTHYS_MOLITRIX.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkCustomWaterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(BvfEntities.HYPOPHTHALMICHTHYS_NOBILIS.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkCustomWaterSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(BvfEntities.ISURUS_OXYRINCHUS.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkPufferSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(BvfEntities.SPHYRNA_MOKARRAN.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkPufferSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
+        event.register(BvfEntities.SPHYRNA_LEWINI.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkPufferSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(BvfEntities.HEPTRANCHIAS_PERLO.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkHeptranchiasPerloSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(BvfEntities.LATIMERIA_CHALUMNAE.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkLatimeriaSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);
         event.register(BvfEntities.LATIMERIA_MENADOENSIS.get(), SpawnPlacements.Type.IN_WATER, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, EntityAttributeHandler::checkLatimeriaSpawnRules, SpawnPlacementRegisterEvent.Operation.REPLACE);

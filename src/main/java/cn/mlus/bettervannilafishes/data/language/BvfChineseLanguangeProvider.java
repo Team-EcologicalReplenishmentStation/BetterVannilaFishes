@@ -36,6 +36,8 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfEntities.NEMATISTIUS_PECTORALIS.get(),"丝帆鱼");
         this.add(BvfEntities.GALEOCERDO_CUVIER.get(),"居氏鼬鲨");
         this.add(BvfEntities.ISURUS_OXYRINCHUS.get(),"尖吻鲭鲨");
+        this.add(BvfEntities.SPHYRNA_MOKARRAN.get(),"无沟双髻鲨");
+        this.add(BvfEntities.SPHYRNA_LEWINI.get(),"路氏双髻鲨");
         this.add(BvfEntities.HEPTRANCHIAS_PERLO.get(),"尖吻七鳃鲨");
         this.add(BvfEntities.LATIMERIA_CHALUMNAE.get(),"西印度洋矛尾鱼");
         this.add(BvfEntities.LATIMERIA_MENADOENSIS.get(),"印尼矛尾鱼");
@@ -125,6 +127,8 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_SPAWN_EGG.get(),"丝帆鱼生成蛋");
         this.add(BvfItems.GALEOCERDO_CUVIER_SPAWN_EGG.get(),"居氏鼬鲨生成蛋");
         this.add(BvfItems.ISURUS_OXYRINCHUS_SPAWN_EGG.get(),"尖吻鲭鲨生成蛋");
+        this.add(BvfItems.SPHYRNA_MOKARRAN_SPAWN_EGG.get(),"无沟双髻鲨生成蛋");
+        this.add(BvfItems.SPHYRNA_LEWINI_SPAWN_EGG.get(),"路氏双髻鲨生成蛋");
         this.add(BvfItems.HEPTRANCHIAS_PERLO_SPAWN_EGG.get(),"尖吻七鳃鲨生成蛋");
         this.add(BvfItems.LATIMERIA_CHALUMNAE_SPAWN_EGG.get(),"西印度洋矛尾鱼生成蛋");
         this.add(BvfItems.LATIMERIA_MENADOENSIS_SPAWN_EGG.get(),"印尼矛尾鱼生成蛋");
@@ -205,6 +209,8 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_BUCKET.get(),"丝帆鱼桶");
         this.add(BvfItems.GALEOCERDO_CUVIER_BUCKET.get(),"居氏鼬鲨桶");
         this.add(BvfItems.ISURUS_OXYRINCHUS_BUCKET.get(),"尖吻鲭鲨桶");
+        this.add(BvfItems.SPHYRNA_MOKARRAN_BUCKET.get(),"无沟双髻鲨桶");
+        this.add(BvfItems.SPHYRNA_LEWINI_BUCKET.get(),"路氏双髻鲨桶");
         this.add(BvfItems.HEPTRANCHIAS_PERLO_BUCKET.get(),"尖吻七鳃鲨桶");
         this.add(BvfItems.LATIMERIA_CHALUMNAE_BUCKET.get(),"西印度洋矛尾鱼桶");
         this.add(BvfItems.LATIMERIA_MENADOENSIS_BUCKET.get(),"印尼矛尾鱼桶");
@@ -282,6 +288,8 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.COOKED_NEMATISTIUS_PECTORALIS.get(),"熟丝帆鱼");
         this.add(BvfItems.GALEOCERDO_CUVIER.get(), "居氏鼬鲨");
         this.add(BvfItems.ISURUS_OXYRINCHUS.get(), "尖吻鲭鲨");
+        this.add(BvfItems.SPHYRNA_MOKARRAN.get(), "无沟双髻鲨");
+        this.add(BvfItems.SPHYRNA_LEWINI.get(), "路氏双髻鲨");
         this.add(BvfItems.HEPTRANCHIAS_PERLO.get(), "尖吻七鳃鲨");
         this.add(BvfItems.LATIMERIA_CHALUMNAE.get(), "西印度洋矛尾鱼");
         this.add(BvfItems.LATIMERIA_MENADOENSIS.get(), "印尼矛尾鱼");
@@ -367,6 +375,8 @@ public class BvfChineseLanguangeProvider extends LanguageProvider {
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_SPECIMEN.get(), "丝帆鱼标本");
         this.add(BvfItems.GALEOCERDO_CUVIER_SPECIMEN.get(), "居氏鼬鲨标本");
         this.add(BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get(), "尖吻鲭鲨标本");
+        this.add(BvfItems.SPHYRNA_MOKARRAN_SPECIMEN.get(), "无沟双髻鲨标本");
+        this.add(BvfItems.SPHYRNA_LEWINI_SPECIMEN.get(), "路氏双髻鲨标本");
         this.add(BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get(), "尖吻七鳃鲨标本");
         this.add(BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN.get(), "西印度洋矛尾鱼标本");
         this.add(BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN.get(), "印尼矛尾鱼标本");

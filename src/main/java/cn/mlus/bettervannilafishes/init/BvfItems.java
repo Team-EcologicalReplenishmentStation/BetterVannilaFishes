@@ -1414,6 +1414,20 @@ public class BvfItems {
                     () -> SoundEvents.BUCKET_EMPTY_FISH,
                     new Item.Properties().stacksTo(1)
             ));
+    public static final RegistryObject<Item> SPHYRNA_MOKARRAN_BUCKET = ITEMS.register("sphyrna_mokarran_bucket",
+            () -> new MobBucketItem(
+                    BvfEntities.SPHYRNA_MOKARRAN,
+                    () -> Fluids.WATER,
+                    () -> SoundEvents.BUCKET_EMPTY_FISH,
+                    new Item.Properties().stacksTo(1)
+            ));
+    public static final RegistryObject<Item> SPHYRNA_LEWINI_BUCKET = ITEMS.register("sphyrna_lewini_bucket",
+            () -> new MobBucketItem(
+                    BvfEntities.SPHYRNA_LEWINI,
+                    () -> Fluids.WATER,
+                    () -> SoundEvents.BUCKET_EMPTY_FISH,
+                    new Item.Properties().stacksTo(1)
+            ));
     public static final RegistryObject<Item> HEPTRANCHIAS_PERLO_BUCKET = ITEMS.register("heptranchias_perlo_bucket",
             () -> new MobBucketItem(
                     BvfEntities.HEPTRANCHIAS_PERLO,
@@ -1451,6 +1465,20 @@ public class BvfItems {
                     0x000000,
                     new Item.Properties()
             ));
+    public static final RegistryObject<Item> SPHYRNA_MOKARRAN_SPAWN_EGG = ITEMS.register("sphyrna_mokarran_spawn_egg",
+            () -> new ForgeSpawnEggItem(
+                    BvfEntities.SPHYRNA_MOKARRAN,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
+    public static final RegistryObject<Item> SPHYRNA_LEWINI_SPAWN_EGG = ITEMS.register("sphyrna_lewini_spawn_egg",
+            () -> new ForgeSpawnEggItem(
+                    BvfEntities.SPHYRNA_LEWINI,
+                    0xFFFFFF,
+                    0x000000,
+                    new Item.Properties()
+            ));
     public static final RegistryObject<Item> HEPTRANCHIAS_PERLO_SPAWN_EGG = ITEMS.register("heptranchias_perlo_spawn_egg",
             () -> new ForgeSpawnEggItem(
                     BvfEntities.HEPTRANCHIAS_PERLO,
@@ -1481,6 +1509,14 @@ public class BvfItems {
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationMod(0.4f)
                     .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
                     .build())));
+    public static final RegistryObject<Item> SPHYRNA_MOKARRAN = ITEMS.register("sphyrna_mokarran",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationMod(0.4f)
+                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
+                    .build())));
+    public static final RegistryObject<Item> SPHYRNA_LEWINI = ITEMS.register("sphyrna_lewini",
+            () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationMod(0.4f)
+                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
+                    .build())));
     public static final RegistryObject<Item> HEPTRANCHIAS_PERLO = ITEMS.register("heptranchias_perlo",
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationMod(0.4f)
                     .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 300, 0), 1.0f)
@@ -1493,6 +1529,10 @@ public class BvfItems {
             () -> new RawFishItem(new Item.Properties().food(new FoodProperties.Builder().nutrition(1).saturationMod(0.1f).build())));
     public static final RegistryObject<Item> ISURUS_OXYRINCHUS_SPECIMEN = ITEMS.register("isurus_oxyrinchus_specimen",
             () -> new BlockItem(BvfBlocks.ISURUS_OXYRINCHUS_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> SPHYRNA_MOKARRAN_SPECIMEN = ITEMS.register("sphyrna_mokarran_specimen",
+            () -> new BlockItem(BvfBlocks.SPHYRNA_MOKARRAN_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> SPHYRNA_LEWINI_SPECIMEN = ITEMS.register("sphyrna_lewini_specimen",
+            () -> new BlockItem(BvfBlocks.SPHYRNA_LEWINI_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final RegistryObject<Item> HEPTRANCHIAS_PERLO_SPECIMEN = ITEMS.register("heptranchias_perlo_specimen",
             () -> new BlockItem(BvfBlocks.HEPTRANCHIAS_PERLO_SPECIMEN.get(),new Item.Properties().stacksTo(1)));
     public static final RegistryObject<Item> LATIMERIA_CHALUMNAE_SPECIMEN = ITEMS.register("latimeria_chalumnae_specimen",

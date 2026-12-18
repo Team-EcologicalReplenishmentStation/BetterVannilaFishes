@@ -32,6 +32,10 @@ public class BvfBiomeSpawnCostModifier implements BiomeModifier {
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.NEMATISTIUS_PECTORALIS.get(),0.8,0.35);
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.GALEOCERDO_CUVIER.get(),1.5,0.35);
                 builder.getMobSpawnSettings().addMobCharge(BvfEntities.ISURUS_OXYRINCHUS.get(),1.5,0.35);
+                if (biome.is(Biomes.WARM_OCEAN)) {
+                    builder.getMobSpawnSettings().addMobCharge(BvfEntities.SPHYRNA_MOKARRAN.get(),1.5,0.35);
+                    builder.getMobSpawnSettings().addMobCharge(BvfEntities.SPHYRNA_LEWINI.get(),1.5,0.35);
+                }
                 if (biome.is(BiomeTags.IS_DEEP_OCEAN)) {
                     builder.getMobSpawnSettings().addMobCharge(BvfEntities.HEPTRANCHIAS_PERLO.get(), 1.5, 0.35);
                 }

@@ -11,7 +11,9 @@ import net.minecraft.world.entity.Pose;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.behavior.BehaviorUtils;
+import net.minecraft.world.entity.ai.goal.AvoidEntityGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.level.Level;
@@ -47,6 +49,24 @@ public class CheloniaMydas extends DermochelysCoriacea {
     protected void defineSynchedData() {
         super.defineSynchedData();
         this.entityData.define(WATER_IDLE, true);
+    }
+
+    @Override
+    protected void registerGoals() {
+        super.registerGoals();
+        this.goalSelector.addGoal(2, new AvoidEntityGoal<>(this, Player.class, 10.0F, 1.8D, 2.0D) {
+            @Override
+            public void start() {
+                super.start();
+                CheloniaMydas.this.setEscaping(true);
+            }
+
+            @Override
+            public void stop() {
+                super.stop();
+                CheloniaMydas.this.setEscaping(false);
+            }
+        });
     }
 
     @Override

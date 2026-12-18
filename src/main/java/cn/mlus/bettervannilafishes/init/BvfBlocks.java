@@ -158,6 +158,10 @@ public class BvfBlocks {
 
     public static final RegistryObject<Block> ISURUS_OXYRINCHUS_SPECIMEN = BLOCKS.register("isurus_oxyrinchus_specimen",
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.ISURUS_OXYRINCHUS_SPECIMEN));
+    public static final RegistryObject<Block> SPHYRNA_MOKARRAN_SPECIMEN = BLOCKS.register("sphyrna_mokarran_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.SPHYRNA_MOKARRAN_SPECIMEN));
+    public static final RegistryObject<Block> SPHYRNA_LEWINI_SPECIMEN = BLOCKS.register("sphyrna_lewini_specimen",
+            () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.SPHYRNA_LEWINI_SPECIMEN));
     public static final RegistryObject<Block> HEPTRANCHIAS_PERLO_SPECIMEN = BLOCKS.register("heptranchias_perlo_specimen",
             () -> new FishSpecimen(Block.Properties.of().strength(1.5f).noOcclusion(), BvfBlockEntities.HEPTRANCHIAS_PERLO_SPECIMEN));
     public static final RegistryObject<Block> LATIMERIA_CHALUMNAE_SPECIMEN = BLOCKS.register("latimeria_chalumnae_specimen",

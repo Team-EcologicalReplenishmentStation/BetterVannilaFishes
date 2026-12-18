@@ -38,6 +38,8 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfEntities.NEMATISTIUS_PECTORALIS.get(),"Nematistius pectoralis");
         this.add(BvfEntities.GALEOCERDO_CUVIER.get(),"Galeocerdo cuvier");
         this.add(BvfEntities.ISURUS_OXYRINCHUS.get(),"Isurus oxyrinchus");
+        this.add(BvfEntities.SPHYRNA_MOKARRAN.get(),"Sphyrna mokarran");
+        this.add(BvfEntities.SPHYRNA_LEWINI.get(),"Sphyrna lewini");
         this.add(BvfEntities.HEPTRANCHIAS_PERLO.get(),"Heptranchias perlo");
         this.add(BvfEntities.LATIMERIA_CHALUMNAE.get(),"West Indian Ocean coelacanth");
         this.add(BvfEntities.LATIMERIA_MENADOENSIS.get(),"Indonesian coelacanth");
@@ -126,6 +128,8 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_SPAWN_EGG.get(),"NematistiusPectoralis Spawn Egg");
         this.add(BvfItems.GALEOCERDO_CUVIER_SPAWN_EGG.get(),"Tiger Shark Spawn Egg");
         this.add(BvfItems.ISURUS_OXYRINCHUS_SPAWN_EGG.get(),"Shortfin Mako Shark Spawn Egg");
+        this.add(BvfItems.SPHYRNA_MOKARRAN_SPAWN_EGG.get(),"Great Hammerhead Shark Spawn Egg");
+        this.add(BvfItems.SPHYRNA_LEWINI_SPAWN_EGG.get(),"Scalloped Hammerhead Shark Spawn Egg");
         this.add(BvfItems.HEPTRANCHIAS_PERLO_SPAWN_EGG.get(),"Sharpnose Sevengill Shark Spawn Egg");
         this.add(BvfItems.LATIMERIA_CHALUMNAE_SPAWN_EGG.get(),"West Indian Ocean Coelacanth Spawn Egg");
         this.add(BvfItems.LATIMERIA_MENADOENSIS_SPAWN_EGG.get(),"Indonesian Coelacanth Spawn Egg");
@@ -207,6 +211,8 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_BUCKET.get(),"NematistiusPectoralis Bucket");
         this.add(BvfItems.GALEOCERDO_CUVIER_BUCKET.get(),"Tiger Shark Bucket");
         this.add(BvfItems.ISURUS_OXYRINCHUS_BUCKET.get(),"Shortfin Mako Shark Bucket");
+        this.add(BvfItems.SPHYRNA_MOKARRAN_BUCKET.get(),"Great Hammerhead Shark Bucket");
+        this.add(BvfItems.SPHYRNA_LEWINI_BUCKET.get(),"Scalloped Hammerhead Shark Bucket");
         this.add(BvfItems.HEPTRANCHIAS_PERLO_BUCKET.get(),"Sharpnose Sevengill Shark Bucket");
         this.add(BvfItems.LATIMERIA_CHALUMNAE_BUCKET.get(),"West Indian Ocean Coelacanth Bucket");
         this.add(BvfItems.LATIMERIA_MENADOENSIS_BUCKET.get(),"Indonesian Coelacanth Bucket");
@@ -284,6 +290,8 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.COOKED_NEMATISTIUS_PECTORALIS.get(),"Cooked NematistiusPectoralis");
         this.add(BvfItems.GALEOCERDO_CUVIER.get(),"Tiger Shark");
         this.add(BvfItems.ISURUS_OXYRINCHUS.get(),"Shortfin Mako Shark");
+        this.add(BvfItems.SPHYRNA_MOKARRAN.get(),"Great Hammerhead Shark");
+        this.add(BvfItems.SPHYRNA_LEWINI.get(),"Scalloped Hammerhead Shark");
         this.add(BvfItems.HEPTRANCHIAS_PERLO.get(),"Sharpnose Sevengill Shark");
         this.add(BvfItems.LATIMERIA_CHALUMNAE.get(),"West Indian Ocean Coelacanth");
         this.add(BvfItems.LATIMERIA_MENADOENSIS.get(),"Indonesian Coelacanth");
@@ -369,6 +377,8 @@ public class BvfEnglishLanguageProvider extends LanguageProvider {
         this.add(BvfItems.NEMATISTIUS_PECTORALIS_SPECIMEN.get(),"NematistiusPectoralis Specimen");
         this.add(BvfItems.GALEOCERDO_CUVIER_SPECIMEN.get(),"Tiger Shark Specimen");
         this.add(BvfItems.ISURUS_OXYRINCHUS_SPECIMEN.get(),"Shortfin Mako Shark Specimen");
+        this.add(BvfItems.SPHYRNA_MOKARRAN_SPECIMEN.get(),"Great Hammerhead Shark Specimen");
+        this.add(BvfItems.SPHYRNA_LEWINI_SPECIMEN.get(),"Scalloped Hammerhead Shark Specimen");
         this.add(BvfItems.HEPTRANCHIAS_PERLO_SPECIMEN.get(),"Sharpnose Sevengill Shark Specimen");
         this.add(BvfItems.LATIMERIA_CHALUMNAE_SPECIMEN.get(),"West Indian Ocean Coelacanth Specimen");
         this.add(BvfItems.LATIMERIA_MENADOENSIS_SPECIMEN.get(),"Indonesian Coelacanth Specimen");
